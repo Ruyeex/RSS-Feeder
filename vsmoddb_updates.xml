@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Tue, 01 Dec 2026 05:41:40 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 01:36:18 +0000</lastBuildDate>
   <item>
-    <title>Better Pyrolysis</title>
-    <link>https://mods.vintagestory.at/show/mod/10228</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/10228#10228</guid>
-    <pubDate>Tue, 01 Dec 2026 05:33:31 -0000</pubDate>
-    <description>Adds several new features regarding pyrolyzing different fuels in coke ovens.</description>
+    <title>VS Siding Mod</title>
+    <link>https://mods.vintagestory.at/show/mod/vssiding</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vssiding#12036</guid>
+    <pubDate>Wed, 02 Dec 2026 01:31:36 -0000</pubDate>
+    <description>Layered wall building: framing, infill, and finish materials for thinner, more realistic walls</description>
   </item>
   <item>
-    <title>Seraph's Tiki Glasses</title>
-    <link>https://mods.vintagestory.at/show/mod/seraphstiki</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/seraphstiki#13971</guid>
-    <pubDate>Tue, 01 Dec 2026 05:22:05 -0000</pubDate>
-    <description>Carved tiki mugs and glasses, fierce or happy. Fill them with juice, wine or brandy, then sip!</description>
+    <title>fStats</title>
+    <link>https://mods.vintagestory.at/show/mod/fstats</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fstats#13230</guid>
+    <pubDate>Wed, 02 Dec 2026 01:21:30 -0000</pubDate>
+    <description>A stat library for use with fClasses and fSkills.</description>
   </item>
   <item>
-    <title>Cooperage</title>
-    <link>https://mods.vintagestory.at/show/mod/13970</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13970#13970</guid>
-    <pubDate>Tue, 01 Dec 2026 05:07:29 -0000</pubDate>
-    <description>Adds tuns and equipment related to it to the game</description>
+    <title>Alegacy SteamWorks 2.0</title>
+    <link>https://mods.vintagestory.at/show/mod/alegacysteamworks</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/alegacysteamworks#13423</guid>
+    <pubDate>Wed, 02 Dec 2026 01:09:34 -0000</pubDate>
+    <description>Steam industry: workshops, mining, heating, radio &amp; a full fleet for road, rail, sea, depths &amp; sky.</description>
   </item>
   <item>
-    <title>Cottage Industry</title>
-    <link>https://mods.vintagestory.at/show/mod/cottageindustry</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cottageindustry#12903</guid>
-    <pubDate>Tue, 01 Dec 2026 04:52:43 -0000</pubDate>
-    <description>Rollable barrels, Bulk Production, Animal Power, and Medieval Machines.</description>
+    <title>NQ People</title>
+    <link>https://mods.vintagestory.at/show/mod/nqpeople</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nqpeople#13606</guid>
+    <pubDate>Wed, 02 Dec 2026 01:09:08 -0000</pubDate>
+    <description>Hire guards and workers for your NQ Lands city, paid in Digital Gears.</description>
   </item>
   <item>
-    <title>Cook UI</title>
-    <link>https://mods.vintagestory.at/show/mod/cookui</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cookui#13644</guid>
-    <pubDate>Tue, 01 Dec 2026 04:51:14 -0000</pubDate>
-    <description>Adds a new UI that shows available cooking recipes with the ingredients, their result saturation</description>
+    <title>NQ Command</title>
+    <link>https://mods.vintagestory.at/show/mod/nqcommand</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nqcommand#13827</guid>
+    <pubDate>Wed, 02 Dec 2026 01:07:59 -0000</pubDate>
+    <description>One launcher for every NQ mod window (money, city, villagers, colony). Press U or type /nqc.</description>
+  </item>
+  <item>
+    <title>NQ Colony</title>
+    <link>https://mods.vintagestory.at/show/mod/nqcolony</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nqcolony#13607</guid>
+    <pubDate>Wed, 02 Dec 2026 01:07:45 -0000</pubDate>
+    <description>Pick a building plan, place it on your city plot and let a hired builder raise it.</description>
+  </item>
+  <item>
+    <title>NQ Currency</title>
+    <link>https://mods.vintagestory.at/show/mod/nqcurrency</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nqcurrency#13570</guid>
+    <pubDate>Wed, 02 Dec 2026 01:07:41 -0000</pubDate>
+    <description>NQ Currency adds a currency called the Digital Gear. 1 Digital Gear is worth exactly 1 Rusty Gear</description>
+  </item>
+  <item>
+    <title>NQ Lands</title>
+    <link>https://mods.vintagestory.at/show/mod/nqland</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nqland#13602</guid>
+    <pubDate>Wed, 02 Dec 2026 01:07:15 -0000</pubDate>
+    <description>Cities, plots and land protection for Vintage Story servers, paid in Digital Gears.</description>
+  </item>
+  <item>
+    <title>Coinage</title>
+    <link>https://mods.vintagestory.at/show/mod/coinage</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/coinage#641</guid>
+    <pubDate>Wed, 02 Dec 2026 00:14:26 -0000</pubDate>
+    <description>Design and mint your own custom coins to trade with.</description>
+  </item>
+  <item>
+    <title>Townsfolk</title>
+    <link>https://mods.vintagestory.at/show/mod/13995</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13995#13995</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:51 -0000</pubDate>
+    <description>Manage a town, collect taxes</description>
   </item>
   <item>
     <title>Esoterica</title>
     <link>https://mods.vintagestory.at/show/mod/6087</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/6087#6087</guid>
-    <pubDate>Tue, 01 Dec 2026 04:30:33 -0000</pubDate>
+    <pubDate>Tue, 01 Dec 2026 23:48:05 -0000</pubDate>
     <description>A sixth history community license mod merging the lore from Cultist Simulator with Vintage Story.</description>
   </item>
   <item>
-    <title>Steamwright</title>
-    <link>https://mods.vintagestory.at/show/mod/13585</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13585#13585</guid>
-    <pubDate>Tue, 01 Dec 2026 04:08:19 -0000</pubDate>
-    <description>The Steam Age Has Begun</description>
+    <title>Chisel Flip &amp; Rotate</title>
+    <link>https://mods.vintagestory.at/show/mod/chiselfliprotate</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/chiselfliprotate#13997</guid>
+    <pubDate>Tue, 01 Dec 2026 23:44:41 -0000</pubDate>
+    <description>Flip chiseled blocks in place, rotate them by any angle, or push them to an edge. With undo.</description>
   </item>
   <item>
-    <title>Eternal Seraph: Chisel32</title>
-    <link>https://mods.vintagestory.at/show/mod/eternalschisel32</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/eternalschisel32#8883</guid>
-    <pubDate>Tue, 01 Dec 2026 04:07:45 -0000</pubDate>
-    <description>Chisel32 adds high-detail 32x32x32 chiseling with a dedicated Fine Chisel tool</description>
-  </item>
-  <item>
-    <title>The Remnants Reborn</title>
-    <link>https://mods.vintagestory.at/show/mod/theremnantsreborn</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/theremnantsreborn#6243</guid>
-    <pubDate>Tue, 01 Dec 2026 03:45:06 -0000</pubDate>
-    <description>Adds a series of custom flavor classes heavily inspired by the Vintage Story lore. 1.22 update.</description>
-  </item>
-  <item>
-    <title>Duck Story</title>
-    <link>https://mods.vintagestory.at/show/mod/13909</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13909#13909</guid>
-    <pubDate>Tue, 01 Dec 2026 03:43:25 -0000</pubDate>
-    <description>Adds some duck and goose breeds into the world.</description>
-  </item>
-  <item>
-    <title>Hamlet (Villagers &amp; Villages)</title>
-    <link>https://mods.vintagestory.at/show/mod/hamlet</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/hamlet#13245</guid>
-    <pubDate>Tue, 01 Dec 2026 03:21:46 -0000</pubDate>
-    <description>Start your own village; take on Settlers who become Serfs that cook, farm, craft tools, etc.</description>
-  </item>
-  <item>
-    <title>Temporal Shrines</title>
-    <link>https://mods.vintagestory.at/show/mod/13567</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13567#13567</guid>
-    <pubDate>Tue, 01 Dec 2026 02:54:24 -0000</pubDate>
-    <description>Build shrines, pray for powers, purify unstable land, forge holy weapons and earn endgame armor.</description>
-  </item>
-  <item>
-    <title>Boric Alchemy</title>
-    <link>https://mods.vintagestory.at/show/mod/5577</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/5577#5577</guid>
-    <pubDate>Tue, 01 Dec 2026 02:53:26 -0000</pubDate>
-    <description>Plausible chemistry and mad science; low to no automation! Welcome to the alchemists' guild &lt;3 </description>
-  </item>
-  <item>
-    <title>Leaf Litter</title>
-    <link>https://mods.vintagestory.at/show/mod/leaflitter</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/leaflitter#9984</guid>
-    <pubDate>Tue, 01 Dec 2026 02:25:48 -0000</pubDate>
-    <description>Adds dynamic leaf litter that can be raked, composted, and used as mulch. 2.0 Update!</description>
-  </item>
-  <item>
-    <title>[1.2x] Eldritch's Cute Clothing - UNOFFICIAL</title>
-    <link>https://mods.vintagestory.at/show/mod/cuteclothingunofficial</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cuteclothingunofficial#6096</guid>
-    <pubDate>Tue, 01 Dec 2026 02:04:30 -0000</pubDate>
-    <description>unofficial update to fix Eldritch's Cute Clothing, so it works in modern Vintage Story.</description>
-  </item>
-  <item>
-    <title>Eat Less Often</title>
-    <link>https://mods.vintagestory.at/show/mod/13969</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13969#13969</guid>
-    <pubDate>Tue, 01 Dec 2026 02:02:21 -0000</pubDate>
-    <description>your stomach is now 2500 instead of 1500. that's it.</description>
+    <title>Opttage IA</title>
+    <link>https://mods.vintagestory.at/show/mod/opttageia</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/opttageia#13933</guid>
+    <pubDate>Tue, 01 Dec 2026 23:33:25 -0000</pubDate>
+    <description>Wildlife that lives like in nature: packs, dens, territory and reactions true to each species</description>
   </item>
   <item>
     <title>WSM - Kinematics Skills Bridge ( Experimental )</title>
-    <link>https://mods.vintagestory.at/show/mod/wsmksb</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/wsmksb#13968</guid>
-    <pubDate>Tue, 01 Dec 2026 01:57:02 -0000</pubDate>
+    <link>https://mods.vintagestory.at/show/mod/kinematicsskillsbridge</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/kinematicsskillsbridge#13968</guid>
+    <pubDate>Tue, 01 Dec 2026 23:29:18 -0000</pubDate>
     <description>Bridges Vintage Kinematics and FSkills with balanced automation XP and multiplayer machine claims.</description>
   </item>
   <item>
-    <title>Seraph's Shuffle</title>
-    <link>https://mods.vintagestory.at/show/mod/seraphsshuffle</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/seraphsshuffle#13925</guid>
-    <pubDate>Tue, 01 Dec 2026 01:36:27 -0000</pubDate>
-    <description>A colour-and-number card game for 2–6 players and bots. Match, skip, reverse and call ONE CARD!</description>
+    <title>FooAlterations</title>
+    <link>https://mods.vintagestory.at/show/mod/6878</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/6878#6878</guid>
+    <pubDate>Tue, 01 Dec 2026 23:09:59 -0000</pubDate>
+    <description>Tweaks for server</description>
   </item>
   <item>
-    <title>Animalica Requests</title>
-    <link>https://mods.vintagestory.at/show/mod/animalicare</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/animalicare#11876</guid>
-    <pubDate>Tue, 01 Dec 2026 01:27:40 -0000</pubDate>
-    <description>Adds deer antlers for foxes and hares, plus a tailless fox option.</description>
+    <title>Nails Matter</title>
+    <link>https://mods.vintagestory.at/show/mod/13996</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13996#13996</guid>
+    <pubDate>Tue, 01 Dec 2026 23:09:56 -0000</pubDate>
+    <description>Nail metal and plank wood now show on gates, doors, chests and trunks. 13 metals, purely cosmetic.</description>
   </item>
   <item>
-    <title>Animalica - Enemies</title>
-    <link>https://mods.vintagestory.at/show/mod/animalicae</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/animalicae#10894</guid>
-    <pubDate>Tue, 01 Dec 2026 01:27:17 -0000</pubDate>
-    <description>Play as 24 enemy models, including drifters, bowtorn, locusts, and shivers.</description>
+    <title>Raft Dismount Fix</title>
+    <link>https://mods.vintagestory.at/show/mod/13297</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13297#13297</guid>
+    <pubDate>Tue, 01 Dec 2026 23:09:45 -0000</pubDate>
+    <description>Fixes getting off rafts and boats dropping you in the water when the server lags</description>
   </item>
   <item>
-    <title>Animalica - Compatibility Pack 3 (Dinosaurs)</title>
-    <link>https://mods.vintagestory.at/show/mod/animalicadinos</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/animalicadinos#10562</guid>
-    <pubDate>Tue, 01 Dec 2026 01:26:48 -0000</pubDate>
-    <description>Adds clothing-capable playable dinosaurs and marine reptiles from Legacy of the Phanerozoic modules</description>
+    <title>Blight &amp; Blossom</title>
+    <link>https://mods.vintagestory.at/show/mod/blightblossom</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/blightblossom#13994</guid>
+    <pubDate>Tue, 01 Dec 2026 22:41:16 -0000</pubDate>
+    <description>Realistic crop diseases that spread between related crops, linger in soil and follow the weather.</description>
   </item>
   <item>
-    <title>Animalica - Compatibility pack 2: (FotSA)</title>
-    <link>https://mods.vintagestory.at/show/mod/animalicafotsa</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/animalicafotsa#10561</guid>
-    <pubDate>Tue, 01 Dec 2026 01:26:30 -0000</pubDate>
-    <description>Adds playable animals from 20 Fauna of the Stone Age modules, with clothing and species traits.</description>
+    <title>Bandit Raids</title>
+    <link>https://mods.vintagestory.at/show/mod/13785</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13785#13785</guid>
+    <pubDate>Tue, 01 Dec 2026 22:33:39 -0000</pubDate>
+    <description>Bandits that raid your base, loot your chests, set fire to your lands</description>
   </item>
   <item>
-    <title>Animalica - Compatibility pack 1</title>
-    <link>https://mods.vintagestory.at/show/mod/animalicac</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/animalicac#9798</guid>
-    <pubDate>Tue, 01 Dec 2026 01:26:15 -0000</pubDate>
-    <description>Adds a small list of modded animals as players!</description>
+    <title>Warbands</title>
+    <link>https://mods.vintagestory.at/show/mod/13897</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13897#13897</guid>
+    <pubDate>Tue, 01 Dec 2026 22:32:38 -0000</pubDate>
+    <description>Assemble warbands and command them on the battlefield</description>
   </item>
   <item>
-    <title>Animalica - Hooved Animals</title>
-    <link>https://mods.vintagestory.at/show/mod/animalicah</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/animalicah#9797</guid>
-    <pubDate>Tue, 01 Dec 2026 01:26:01 -0000</pubDate>
-    <description>Adds all the hooved animals as playable models!</description>
+    <title>Sauce-a-lot</title>
+    <link>https://mods.vintagestory.at/show/mod/5721</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/5721#5721</guid>
+    <pubDate>Tue, 01 Dec 2026 21:43:12 -0000</pubDate>
+    <description>This mod adds several sauces that can be used in meals and for slathering onto meats!</description>
   </item>
   <item>
-    <title>Animalica - Small &amp; Odd</title>
-    <link>https://mods.vintagestory.at/show/mod/animalicaso</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/animalicaso#9796</guid>
-    <pubDate>Tue, 01 Dec 2026 01:25:47 -0000</pubDate>
-    <description>Adds the small goober animals like raccoons, chickens, and rabbits as players</description>
+    <title>Lazy Charcoal Kiln</title>
+    <link>https://mods.vintagestory.at/show/mod/13972</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13972#13972</guid>
+    <pubDate>Tue, 01 Dec 2026 21:39:15 -0000</pubDate>
+    <description>Adds 2 new blocks to automate charcoal production</description>
   </item>
   <item>
-    <title>Animalica - Bears</title>
-    <link>https://mods.vintagestory.at/show/mod/animalicab</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/animalicab#9795</guid>
-    <pubDate>Tue, 01 Dec 2026 01:25:27 -0000</pubDate>
-    <description>Adds Bears as player choices</description>
+    <title>primalfc - Metal Pots</title>
+    <link>https://mods.vintagestory.at/show/mod/metalpotsprimal</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/metalpotsprimal#13993</guid>
+    <pubDate>Tue, 01 Dec 2026 21:23:15 -0000</pubDate>
+    <description>Metal pots but nerfed</description>
+  </item>
+  <item>
+    <title>Wilderlands Winter</title>
+    <link>https://mods.vintagestory.at/show/mod/12678</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12678#12678</guid>
+    <pubDate>Tue, 01 Dec 2026 21:14:33 -0000</pubDate>
+    <description>realistic snow, ice, skiing, snowshoes, snow goggles, blizzards, cold water shock, icebergs, sea ice</description>
+  </item>
+  <item>
+    <title>RoyDdraig's Patch</title>
+    <link>https://mods.vintagestory.at/show/mod/12137</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12137#12137</guid>
+    <pubDate>Tue, 01 Dec 2026 21:06:21 -0000</pubDate>
+    <description>Patch for compatibility for private server</description>
+  </item>
+  <item>
+    <title>Advanced Tool Parts</title>
+    <link>https://mods.vintagestory.at/show/mod/advancedtoolparts</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/advancedtoolparts#11633</guid>
+    <pubDate>Tue, 01 Dec 2026 21:02:48 -0000</pubDate>
+    <description>Add handles and bindings to your tools to make them faster and last longer!</description>
+  </item>
+  <item>
+    <title>ClaimLink</title>
+    <link>https://mods.vintagestory.at/show/mod/11054</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/11054#11054</guid>
+    <pubDate>Tue, 01 Dec 2026 21:02:41 -0000</pubDate>
+    <description>Links vanilla land claims to a player group and adds a protected buffer zone around them.</description>
   </item>
   <item>
     <title>TaborAddon</title>
     <link>https://mods.vintagestory.at/show/mod/tad</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/tad#13964</guid>
-    <pubDate>Tue, 01 Dec 2026 00:41:36 -0000</pubDate>
+    <pubDate>Tue, 01 Dec 2026 20:03:57 -0000</pubDate>
     <description>Add some entities for Tabor servers</description>
   </item>
   <item>
-    <title>Geologic Coal Seams</title>
-    <link>https://mods.vintagestory.at/show/mod/coalseams</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/coalseams#12883</guid>
-    <pubDate>Tue, 01 Dec 2026 00:03:49 -0000</pubDate>
-    <description>Big stacked geologic coal seams in four ranks, with outcrops, loose coal and fireclay.</description>
+    <title>[Alpha] XellsGuns</title>
+    <link>https://mods.vintagestory.at/show/mod/13990</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13990#13990</guid>
+    <pubDate>Tue, 01 Dec 2026 19:33:53 -0000</pubDate>
+    <description>Modern Weapons with Modular Attachments and Animations.</description>
   </item>
   <item>
-    <title>Stack Nearby</title>
-    <link>https://mods.vintagestory.at/show/mod/stacknearby</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/stacknearby#13967</guid>
-    <pubDate>Mon, 30 Nov 2026 23:53:36 -0000</pubDate>
-    <description>Stack the hovered item, or your whole backpack, into nearby chests that already hold the same item.</description>
-  </item>
-  <item>
-    <title>Rustbound Magic</title>
-    <link>https://mods.vintagestory.at/show/mod/rustboundmagic</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/rustboundmagic#1290</guid>
-    <pubDate>Mon, 30 Nov 2026 23:53:04 -0000</pubDate>
-    <description>Adds magic to Vintage Story.</description>
+    <title>Player Model lib</title>
+    <link>https://mods.vintagestory.at/show/mod/playermodellib</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/playermodellib#3910</guid>
+    <pubDate>Tue, 01 Dec 2026 19:27:58 -0000</pubDate>
+    <description>Library for adding new player races</description>
   </item>
 </channel>
 </rss>
