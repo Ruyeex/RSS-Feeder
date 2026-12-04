@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Thu, 03 Dec 2026 00:02:13 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 01:49:52 +0000</lastBuildDate>
   <item>
-    <title>Diet Setup</title>
-    <link>https://mods.vintagestory.at/show/mod/dietsetup</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/dietsetup#11576</guid>
-    <pubDate>Thu, 03 Dec 2026 00:01:22 -0000</pubDate>
-    <description>Configurable food preferences, nutrition and spoilage responses, with optional race diets.</description>
+    <title>Okus Handbook</title>
+    <link>https://mods.vintagestory.at/show/mod/okus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/okus#14040</guid>
+    <pubDate>Fri, 04 Dec 2026 01:41:09 -0000</pubDate>
+    <description>Client-side handbook performance mod</description>
   </item>
   <item>
-    <title>RFMechanics</title>
-    <link>https://mods.vintagestory.at/show/mod/rfmechanics</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/rfmechanics#11578</guid>
-    <pubDate>Wed, 02 Dec 2026 23:59:12 -0000</pubDate>
-    <description>Race-specific abilities and survival mechanics. WIP but currently has climbing, growing orcs, etc</description>
+    <title>Mining Expanded</title>
+    <link>https://mods.vintagestory.at/show/mod/miningexpanded</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/miningexpanded#12882</guid>
+    <pubDate>Fri, 04 Dec 2026 01:32:28 -0000</pubDate>
+    <description>Mine air and ventilation, firedamp, dust, blasting, ore quality, cribs and miner's hard hats.</description>
   </item>
   <item>
-    <title>NQ Currency</title>
-    <link>https://mods.vintagestory.at/show/mod/nqcurrency</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nqcurrency#13570</guid>
-    <pubDate>Wed, 02 Dec 2026 23:47:36 -0000</pubDate>
-    <description>NQ Currency adds a currency called the Digital Gear. 1 Digital Gear is worth exactly 1 Rusty Gear</description>
+    <title>Steelworks</title>
+    <link>https://mods.vintagestory.at/show/mod/steelworks</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/steelworks#13799</guid>
+    <pubDate>Fri, 04 Dec 2026 00:48:59 -0000</pubDate>
+    <description>Advanced metallurgy, multiblock steelmaking, specialty alloys, expanded equipment progression</description>
   </item>
   <item>
-    <title>Fast Ground Stacking</title>
-    <link>https://mods.vintagestory.at/show/mod/fastplace</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fastplace#10420</guid>
-    <pubDate>Wed, 02 Dec 2026 23:41:31 -0000</pubDate>
-    <description>Increases the bulk stack quantity on a few base game resources.</description>
+    <title>Steamwright</title>
+    <link>https://mods.vintagestory.at/show/mod/13585</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13585#13585</guid>
+    <pubDate>Fri, 04 Dec 2026 00:28:21 -0000</pubDate>
+    <description>The Steam Age Has Begun</description>
   </item>
   <item>
-    <title>Seraph's Tiki Glasses</title>
-    <link>https://mods.vintagestory.at/show/mod/seraphstiki</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/seraphstiki#13971</guid>
-    <pubDate>Wed, 02 Dec 2026 23:18:12 -0000</pubDate>
-    <description>Carved tiki mugs and glasses, fierce or happy. Fill them with juice, wine or brandy, then sip!</description>
-  </item>
-  <item>
-    <title>Modding Cleanup</title>
-    <link>https://mods.vintagestory.at/show/mod/moddingcleanup</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/moddingcleanup#13883</guid>
-    <pubDate>Wed, 02 Dec 2026 23:05:41 -0000</pubDate>
-    <description>Find and clean up leftover blocks and items of removed mods. Admin tool.</description>
-  </item>
-  <item>
-    <title>TaborServers</title>
-    <link>https://mods.vintagestory.at/show/mod/taborservers</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/taborservers#10491</guid>
-    <pubDate>Wed, 02 Dec 2026 22:54:17 -0000</pubDate>
-    <description>Patches fo most of Tabor servers</description>
-  </item>
-  <item>
-    <title>Inventory Organizer</title>
-    <link>https://mods.vintagestory.at/show/mod/inventoryorganizer</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/inventoryorganizer#13918</guid>
-    <pubDate>Wed, 02 Dec 2026 22:25:22 -0000</pubDate>
-    <description>Every chest around you in one window, sorting, search, quick stack, locked slots, inventory tweaks.</description>
-  </item>
-  <item>
-    <title>TaborAddon</title>
-    <link>https://mods.vintagestory.at/show/mod/tad</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/tad#13964</guid>
-    <pubDate>Wed, 02 Dec 2026 22:18:14 -0000</pubDate>
-    <description>Add some entities for Tabor servers</description>
+    <title>vscomputer</title>
+    <link>https://mods.vintagestory.at/show/mod/vscomputer</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vscomputer#14032</guid>
+    <pubDate>Fri, 04 Dec 2026 00:23:32 -0000</pubDate>
+    <description>Vibecoded! VSComputers  Programmable computers for Vintage Story, inspired by ComputerCraft.</description>
   </item>
   <item>
     <title>[Alpha] XellsGuns</title>
     <link>https://mods.vintagestory.at/show/mod/13990</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13990#13990</guid>
-    <pubDate>Wed, 02 Dec 2026 22:04:45 -0000</pubDate>
+    <pubDate>Fri, 04 Dec 2026 00:04:59 -0000</pubDate>
     <description>Modern Weapons with Modular Attachments and Animations.</description>
-  </item>
-  <item>
-    <title>Rope Arrow</title>
-    <link>https://mods.vintagestory.at/show/mod/ropearrow</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ropearrow#12473</guid>
-    <pubDate>Wed, 02 Dec 2026 22:00:03 -0000</pubDate>
-    <description>Adds a new tool called "Rope Arrow" to the game that releases a climbable rope.</description>
-  </item>
-  <item>
-    <title>RecyclingTools</title>
-    <link>https://mods.vintagestory.at/show/mod/4041</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/4041#4041</guid>
-    <pubDate>Wed, 02 Dec 2026 21:55:17 -0000</pubDate>
-    <description>Be eco-friendly and don't waste - recycle your old tools into valuable resources!</description>
-  </item>
-  <item>
-    <title>Easy Building</title>
-    <link>https://mods.vintagestory.at/show/mod/3290</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/3290#3290</guid>
-    <pubDate>Wed, 02 Dec 2026 21:48:32 -0000</pubDate>
-    <description>A simple mod where you get a bit more blocks and items from crafting!</description>
-  </item>
-  <item>
-    <title>Cinematic Ruins (Preview) </title>
-    <link>https://mods.vintagestory.at/show/mod/13879</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13879#13879</guid>
-    <pubDate>Wed, 02 Dec 2026 21:32:35 -0000</pubDate>
-    <description>Ruins remember. Witness the life they once held, and the storm that ended it.</description>
-  </item>
-  <item>
-    <title>Prettyoric Iron</title>
-    <link>https://mods.vintagestory.at/show/mod/12110</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12110#12110</guid>
-    <pubDate>Wed, 02 Dec 2026 21:30:56 -0000</pubDate>
-    <description>makes meteoric iron pretty ☆*✦*(ﾉ◕▿◕)ﾉ*✦*☆</description>
-  </item>
-  <item>
-    <title>Nails Matter</title>
-    <link>https://mods.vintagestory.at/show/mod/13996</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13996#13996</guid>
-    <pubDate>Wed, 02 Dec 2026 21:02:03 -0000</pubDate>
-    <description>Nail metal and plank wood now show on gates, doors, chests and trunks. 13 metals, purely cosmetic.</description>
-  </item>
-  <item>
-    <title>Sticks to Firewood</title>
-    <link>https://mods.vintagestory.at/show/mod/stickstofirewood</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/stickstofirewood#6099</guid>
-    <pubDate>Wed, 02 Dec 2026 21:01:46 -0000</pubDate>
-    <description>put 3 sticks in a line to craft 1 firewood. purposefully not efficient.</description>
-  </item>
-  <item>
-    <title>Songs mod for Mira Server</title>
-    <link>https://mods.vintagestory.at/show/mod/13748</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13748#13748</guid>
-    <pubDate>Wed, 02 Dec 2026 20:58:21 -0000</pubDate>
-    <description>Songs mod for Mira Server</description>
-  </item>
-  <item>
-    <title>fSkills</title>
-    <link>https://mods.vintagestory.at/show/mod/fskills</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fskills#13229</guid>
-    <pubDate>Wed, 02 Dec 2026 20:56:43 -0000</pubDate>
-    <description>A skill and XP mod to support fClasses for Fragments RP.</description>
-  </item>
-  <item>
-    <title>DragoniaQuests</title>
-    <link>https://mods.vintagestory.at/show/mod/10737</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/10737#10737</guid>
-    <pubDate>Wed, 02 Dec 2026 20:47:38 -0000</pubDate>
-    <description>Quests from server Dragonia from based on alegacy base.</description>
-  </item>
-  <item>
-    <title>Hedgerow</title>
-    <link>https://mods.vintagestory.at/show/mod/14012</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14012#14012</guid>
-    <pubDate>Wed, 02 Dec 2026 20:25:22 -0000</pubDate>
-    <description>New fruiting bushes: thorny barberry and early serviceberry. Juice, wine, jam and pie included.</description>
-  </item>
-  <item>
-    <title>FF:X Sinscales</title>
-    <link>https://mods.vintagestory.at/show/mod/sinscales</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/sinscales#14011</guid>
-    <pubDate>Wed, 02 Dec 2026 20:14:37 -0000</pubDate>
-    <description>Adds the sinscales from Final Fantasy X</description>
   </item>
   <item>
     <title>Rooted Forests</title>
     <link>https://mods.vintagestory.at/show/mod/rootedforests</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/rootedforests#10980</guid>
-    <pubDate>Wed, 02 Dec 2026 20:06:33 -0000</pubDate>
-    <description>More natural, grounded forests with handcrafted voxel trunks and rooted tree bases. 1.0.0</description>
+    <pubDate>Thu, 03 Dec 2026 23:35:59 -0000</pubDate>
+    <description>More natural, grounded forests with handcrafted voxel trunks and rooted tree bases. 1.0.1</description>
   </item>
   <item>
-    <title>Seraph's Stabilizer</title>
-    <link>https://mods.vintagestory.at/show/mod/seraphsstabilizer</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/seraphsstabilizer#14006</guid>
-    <pubDate>Wed, 02 Dec 2026 19:25:18 -0000</pubDate>
-    <description>An azure Jonas device for bases on unstable land. Inside its field your stability fills back up.</description>
+    <title>Sauce-a-lot</title>
+    <link>https://mods.vintagestory.at/show/mod/5721</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/5721#5721</guid>
+    <pubDate>Thu, 03 Dec 2026 23:32:12 -0000</pubDate>
+    <description>This mod adds several sauces that can be used in meals and for slathering onto meats!</description>
   </item>
   <item>
-    <title>The Humble Blue Mahoe</title>
-    <link>https://mods.vintagestory.at/show/mod/thbluemahoe</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/thbluemahoe#13872</guid>
-    <pubDate>Wed, 02 Dec 2026 19:11:09 -0000</pubDate>
-    <description>Adds the humble blue mahoe tree to warm climates</description>
+    <title>Real Darkness Forked</title>
+    <link>https://mods.vintagestory.at/show/mod/12727</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12727#12727</guid>
+    <pubDate>Thu, 03 Dec 2026 23:17:03 -0000</pubDate>
+    <description>Removes the fake light in caves and at night</description>
   </item>
   <item>
-    <title>Innovations Tester for Miraserver</title>
-    <link>https://mods.vintagestory.at/show/mod/13637</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13637#13637</guid>
-    <pubDate>Wed, 02 Dec 2026 18:59:44 -0000</pubDate>
-    <description>testing a system</description>
+    <title>Matrix Bridge</title>
+    <link>https://mods.vintagestory.at/show/mod/matrixbridge</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/matrixbridge#13877</guid>
+    <pubDate>Thu, 03 Dec 2026 22:07:16 -0000</pubDate>
+    <description>A Matrix chat bridge to bring discord-like chat bridging to Matrix instances.</description>
+  </item>
+  <item>
+    <title>Nails Matter</title>
+    <link>https://mods.vintagestory.at/show/mod/13996</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13996#13996</guid>
+    <pubDate>Thu, 03 Dec 2026 21:49:49 -0000</pubDate>
+    <description>Nail metal and plank wood now show on gates, doors, chests and trunks. 13 metals, purely cosmetic.</description>
+  </item>
+  <item>
+    <title>Trails Test for Mira Server</title>
+    <link>https://mods.vintagestory.at/show/mod/14038</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14038#14038</guid>
+    <pubDate>Thu, 03 Dec 2026 20:58:18 -0000</pubDate>
+    <description>Trails Test for Mira Server</description>
   </item>
   <item>
     <title>Serverfixes for Miraserver</title>
     <link>https://mods.vintagestory.at/show/mod/12127</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12127#12127</guid>
-    <pubDate>Wed, 02 Dec 2026 18:59:19 -0000</pubDate>
+    <pubDate>Thu, 03 Dec 2026 20:49:47 -0000</pubDate>
     <description>My personal server fixes for small issues and errors</description>
   </item>
   <item>
-    <title>Nothing Is Lost: Smithing &amp; Recycling</title>
-    <link>https://mods.vintagestory.at/show/mod/nothingislost</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nothingislost#13899</guid>
-    <pubDate>Wed, 02 Dec 2026 17:48:42 -0000</pubDate>
-    <description>Split metal returns as bits, work items melt by voxels, and worn tools &amp; armor can be recycled.</description>
+    <title>Innovations Tester for Miraserver</title>
+    <link>https://mods.vintagestory.at/show/mod/13637</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13637#13637</guid>
+    <pubDate>Thu, 03 Dec 2026 20:43:00 -0000</pubDate>
+    <description>testing a system</description>
   </item>
   <item>
-    <title>IndustrialStory</title>
-    <link>https://mods.vintagestory.at/show/mod/industrialstory</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/industrialstory#9209</guid>
-    <pubDate>Wed, 02 Dec 2026 17:37:40 -0000</pubDate>
-    <description>Overhauls metalworking, chemistry, and glassworking. </description>
+    <title>Umfum's Odd Things: Mama's Tea</title>
+    <link>https://mods.vintagestory.at/show/mod/mamastea</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/mamastea#13984</guid>
+    <pubDate>Thu, 03 Dec 2026 20:30:41 -0000</pubDate>
+    <description>Put the kettle on, pour a cup for yourself and your friends, and let mama's tea keep you warm.</description>
   </item>
   <item>
-    <title>Townsfolk</title>
-    <link>https://mods.vintagestory.at/show/mod/13995</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13995#13995</guid>
-    <pubDate>Wed, 02 Dec 2026 17:11:41 -0000</pubDate>
-    <description>Manage a town, collect taxes</description>
+    <title>Lush Flowers</title>
+    <link>https://mods.vintagestory.at/show/mod/lushflowers</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/lushflowers#13787</guid>
+    <pubDate>Thu, 03 Dec 2026 20:09:13 -0000</pubDate>
+    <description>The grass too</description>
+  </item>
+  <item>
+    <title>Gondola Cable Car</title>
+    <link>https://mods.vintagestory.at/show/mod/gondolacablecar</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/gondolacablecar#10934</guid>
+    <pubDate>Thu, 03 Dec 2026 20:03:38 -0000</pubDate>
+    <description>Cumstomizable Small, Medium and Huge gondolas and structures</description>
+  </item>
+  <item>
+    <title>Crow Bros</title>
+    <link>https://mods.vintagestory.at/show/mod/12762</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12762#12762</guid>
+    <pubDate>Thu, 03 Dec 2026 20:01:19 -0000</pubDate>
+    <description>Adds realistic and reactive crows to the game</description>
+  </item>
+  <item>
+    <title>Weather &amp; Temporal Storm Forecast</title>
+    <link>https://mods.vintagestory.at/show/mod/13826</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13826#13826</guid>
+    <pubDate>Thu, 03 Dec 2026 19:35:46 -0000</pubDate>
+    <description>Client-side HUD showing time to next temporal storm and current rift activity, works on any server.</description>
+  </item>
+  <item>
+    <title>Hexxed Client</title>
+    <link>https://mods.vintagestory.at/show/mod/hexxed</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/hexxed#10240</guid>
+    <pubDate>Thu, 03 Dec 2026 19:33:50 -0000</pubDate>
+    <description>Early client support for an upcoming Vintage Story multiplayer games network.</description>
+  </item>
+  <item>
+    <title>Fotsa taxidermy remover for Mira server</title>
+    <link>https://mods.vintagestory.at/show/mod/13638</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13638#13638</guid>
+    <pubDate>Thu, 03 Dec 2026 19:14:58 -0000</pubDate>
+    <description>just removes that stuff</description>
+  </item>
+  <item>
+    <title>Alegacy Quest Framework</title>
+    <link>https://mods.vintagestory.at/show/mod/alegacyquestframework</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/alegacyquestframework#6609</guid>
+    <pubDate>Thu, 03 Dec 2026 18:53:42 -0000</pubDate>
+    <description>Alegacy Quest Framework is a full-featured quest and boss combat engine for Vintage Story.</description>
+  </item>
+  <item>
+    <title>The Humble Pink Ivory</title>
+    <link>https://mods.vintagestory.at/show/mod/thpinkivory</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/thpinkivory#14036</guid>
+    <pubDate>Thu, 03 Dec 2026 18:42:51 -0000</pubDate>
+    <description>Adds the humble pink ivory tree to warm climates</description>
+  </item>
+  <item>
+    <title>VS Village</title>
+    <link>https://mods.vintagestory.at/show/mod/vsvillage</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vsvillage#586</guid>
+    <pubDate>Thu, 03 Dec 2026 18:36:17 -0000</pubDate>
+    <description>Adds villages and villagers to the world.</description>
+  </item>
+  <item>
+    <title>ClaimLink</title>
+    <link>https://mods.vintagestory.at/show/mod/11054</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/11054#11054</guid>
+    <pubDate>Thu, 03 Dec 2026 17:51:19 -0000</pubDate>
+    <description>Links vanilla land claims to a player group and adds a protected buffer zone around them.</description>
+  </item>
+  <item>
+    <title>Signals Link</title>
+    <link>https://mods.vintagestory.at/show/mod/signalslink</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/signalslink#5907</guid>
+    <pubDate>Thu, 03 Dec 2026 17:27:00 -0000</pubDate>
+    <description>Automate your world: chutes, hoses, docks and anchors controlled by signals and paper</description>
+  </item>
+  <item>
+    <title>Chisel Placement Rotation</title>
+    <link>https://mods.vintagestory.at/show/mod/14035</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14035#14035</guid>
+    <pubDate>Thu, 03 Dec 2026 17:26:36 -0000</pubDate>
+    <description>Makes placed chiseled blocks rotate with your facing, so they no longer work as a compass</description>
+  </item>
+  <item>
+    <title>CollapseStory</title>
+    <link>https://mods.vintagestory.at/show/mod/7776</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/7776#7776</guid>
+    <pubDate>Thu, 03 Dec 2026 17:22:19 -0000</pubDate>
+    <description>Adds structural and material physics to building blocks, and greatly expands beam functionality.</description>
+  </item>
+  <item>
+    <title>The Witching Way</title>
+    <link>https://mods.vintagestory.at/show/mod/thewitchingway</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/thewitchingway#12917</guid>
+    <pubDate>Thu, 03 Dec 2026 17:20:32 -0000</pubDate>
+    <description>Bringing magical practice into Vintage Story through meaningful mechanics and subtle progression.</description>
+  </item>
+  <item>
+    <title>Mira's Food Tastes</title>
+    <link>https://mods.vintagestory.at/show/mod/13640</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13640#13640</guid>
+    <pubDate>Thu, 03 Dec 2026 17:16:04 -0000</pubDate>
+    <description>A test version of a food mod</description>
   </item>
 </channel>
 </rss>
