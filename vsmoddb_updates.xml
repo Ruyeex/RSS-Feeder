@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Sat, 05 Dec 2026 03:25:51 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 13:01:55 +0000</lastBuildDate>
   <item>
-    <title>Handbook &amp; Craft Optimizer.</title>
-    <link>https://mods.vintagestory.at/show/mod/handbookcraftoptimizer</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/handbookcraftoptimizer#12626</guid>
-    <pubDate>Sat, 05 Dec 2026 03:09:51 -0000</pubDate>
-    <description>Find recipes fast, discover what uses each ingredient, and reduce crafting-grid lag.</description>
-  </item>
-  <item>
-    <title>The Humble Blue Mahoe</title>
-    <link>https://mods.vintagestory.at/show/mod/thbluemahoe</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/thbluemahoe#13872</guid>
-    <pubDate>Sat, 05 Dec 2026 03:00:50 -0000</pubDate>
-    <description>Adds the humble blue mahoe tree to warm climates</description>
-  </item>
-  <item>
-    <title>The Humble Pink Ivory</title>
-    <link>https://mods.vintagestory.at/show/mod/thpinkivory</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/thpinkivory#14036</guid>
-    <pubDate>Sat, 05 Dec 2026 02:56:11 -0000</pubDate>
-    <description>Adds the humble pink ivory tree to warm climates</description>
-  </item>
-  <item>
-    <title>Vintage Aging</title>
-    <link>https://mods.vintagestory.at/show/mod/vintageaging</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintageaging#10206</guid>
-    <pubDate>Sat, 05 Dec 2026 02:54:03 -0000</pubDate>
-    <description>Tracks player in-game age, applies a probabilistic death-roll system and lives system.</description>
-  </item>
-  <item>
-    <title>Ignis Clothing</title>
-    <link>https://mods.vintagestory.at/show/mod/7614</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/7614#7614</guid>
-    <pubDate>Sat, 05 Dec 2026 02:40:56 -0000</pubDate>
-    <description>Assorted clothing and equipment for Ignis group.</description>
-  </item>
-  <item>
-    <title>Swiss Prospecting Tool</title>
-    <link>https://mods.vintagestory.at/show/mod/swissprospectingtool</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/swissprospectingtool#14039</guid>
-    <pubDate>Sat, 05 Dec 2026 02:33:58 -0000</pubDate>
-    <description>Enhanced prospecting with resource scans, deposit directions, map markers and chunk highlights.</description>
-  </item>
-  <item>
-    <title>Wilderlands Adjustments</title>
-    <link>https://mods.vintagestory.at/show/mod/7320</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/7320#7320</guid>
-    <pubDate>Sat, 05 Dec 2026 02:33:42 -0000</pubDate>
-    <description>A repository for a number of configurable values to adjust base game and Wilderlands mods content.</description>
-  </item>
-  <item>
-    <title>Vintage E</title>
-    <link>https://mods.vintagestory.at/show/mod/12625</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12625#12625</guid>
-    <pubDate>Sat, 05 Dec 2026 02:14:22 -0000</pubDate>
-    <description>Project E for vintage story</description>
-  </item>
-  <item>
-    <title>Eternal Seraph: Patch</title>
-    <link>https://mods.vintagestory.at/show/mod/eternalspatch</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/eternalspatch#2455</guid>
-    <pubDate>Sat, 05 Dec 2026 02:06:35 -0000</pubDate>
-    <description>Патч для серверу Вічний Серафим. Patch for the server Eternal Seraph.</description>
+    <title>Matrix Bridge</title>
+    <link>https://mods.vintagestory.at/show/mod/matrixbridge</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/matrixbridge#13877</guid>
+    <pubDate>Sat, 05 Dec 2026 12:56:52 -0000</pubDate>
+    <description>A Matrix chat bridge to bring discord-like chat bridging to Matrix instances.</description>
   </item>
   <item>
     <title>Frontiers Lootboxes</title>
     <link>https://mods.vintagestory.at/show/mod/frontierslootboxes</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/frontierslootboxes#10369</guid>
-    <pubDate>Sat, 05 Dec 2026 01:57:25 -0000</pubDate>
+    <pubDate>Sat, 05 Dec 2026 12:47:49 -0000</pubDate>
     <description>The weighted reward-roll item class other Frontier mods build on.</description>
   </item>
   <item>
-    <title>Moar Blocks</title>
-    <link>https://mods.vintagestory.at/show/mod/13750</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13750#13750</guid>
-    <pubDate>Sat, 05 Dec 2026 01:47:43 -0000</pubDate>
-    <description>A straightforward mod to add more realistic construction blocks to the game.</description>
+    <title>Server.Vote - Vote for your server</title>
+    <link>https://mods.vintagestory.at/show/mod/vote</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vote#14069</guid>
+    <pubDate>Sat, 05 Dec 2026 12:37:01 -0000</pubDate>
+    <description>Integrates Server.Vote to reward players for voting on your Vintage Story server.</description>
   </item>
   <item>
-    <title>Crown &amp; Coalition Chapter 2</title>
-    <link>https://mods.vintagestory.at/show/mod/11428</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/11428#11428</guid>
-    <pubDate>Sat, 05 Dec 2026 01:43:21 -0000</pubDate>
-    <description>Chapter 2 additions for C&amp;C.</description>
+    <title>Prosequor - Skills, Levels, Trees and Stats</title>
+    <link>https://mods.vintagestory.at/show/mod/11674</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/11674#11674</guid>
+    <pubDate>Sat, 05 Dec 2026 12:11:12 -0000</pubDate>
+    <description>Adds a full-throated, first-class skill, levelling and attributes system to Vintage Story.</description>
   </item>
   <item>
-    <title>Nothing Is Lost: Smithing &amp; Recycling</title>
-    <link>https://mods.vintagestory.at/show/mod/nothingislost</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nothingislost#13899</guid>
-    <pubDate>Sat, 05 Dec 2026 01:23:14 -0000</pubDate>
-    <description>Split metal returns as bits, work items melt by voxels, and worn tools &amp; armor can be recycled.</description>
+    <title>Electrical Progressive: Industry</title>
+    <link>https://mods.vintagestory.at/show/mod/electricalprogressiveindustry</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/electricalprogressiveindustry#5096</guid>
+    <pubDate>Sat, 05 Dec 2026 12:08:46 -0000</pubDate>
+    <description>Adds industrial devices</description>
   </item>
   <item>
-    <title>Lush Grass</title>
-    <link>https://mods.vintagestory.at/show/mod/13754</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13754#13754</guid>
-    <pubDate>Sat, 05 Dec 2026 00:40:14 -0000</pubDate>
-    <description>Makes grass... Grassier!</description>
+    <title>Electrical Progressive: QOL</title>
+    <link>https://mods.vintagestory.at/show/mod/electricalprogressiveqol</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/electricalprogressiveqol#3693</guid>
+    <pubDate>Sat, 05 Dec 2026 12:06:10 -0000</pubDate>
+    <description>Additional electrical devices</description>
   </item>
   <item>
-    <title>fStats</title>
-    <link>https://mods.vintagestory.at/show/mod/fstats</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fstats#13230</guid>
-    <pubDate>Sat, 05 Dec 2026 00:38:19 -0000</pubDate>
-    <description>A stat library for use with fClasses and fSkills.</description>
+    <title>Electrical Progressive: Basics</title>
+    <link>https://mods.vintagestory.at/show/mod/electricalprogressivebasics</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/electricalprogressivebasics#3692</guid>
+    <pubDate>Sat, 05 Dec 2026 12:03:27 -0000</pubDate>
+    <description>Basic electrical devices</description>
   </item>
   <item>
-    <title>1.23 Backport</title>
-    <link>https://mods.vintagestory.at/show/mod/123backport</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/123backport#13662</guid>
-    <pubDate>Sat, 05 Dec 2026 00:33:13 -0000</pubDate>
-    <description>Backports some things from 1.23 to 1.22 for servers that cannot update.</description>
+    <title>𝓦𝓻𝓲𝓽𝓽𝓮𝓷 𝓦𝓸𝓻𝓭 - parchment and book overhaul</title>
+    <link>https://mods.vintagestory.at/show/mod/writtenword</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/writtenword#12602</guid>
+    <pubDate>Sat, 05 Dec 2026 12:02:57 -0000</pubDate>
+    <description>Parchment and book overhaul. Parchments can be placed on walls, adds nickname-only signatures</description>
   </item>
   <item>
-    <title>LogicalNerfs</title>
-    <link>https://mods.vintagestory.at/show/mod/13980</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13980#13980</guid>
-    <pubDate>Fri, 04 Dec 2026 23:51:30 -0000</pubDate>
-    <description>nerfs direction and time cues, chisel, logoff and dev overlay exploits</description>
+    <title>Electrical Progressive: Core</title>
+    <link>https://mods.vintagestory.at/show/mod/electricalprogressivecore</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/electricalprogressivecore#3691</guid>
+    <pubDate>Sat, 05 Dec 2026 12:01:05 -0000</pubDate>
+    <description>Electrical logic library</description>
   </item>
   <item>
-    <title>Rustbound Magic</title>
-    <link>https://mods.vintagestory.at/show/mod/rustboundmagic</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/rustboundmagic#1290</guid>
-    <pubDate>Fri, 04 Dec 2026 23:48:01 -0000</pubDate>
-    <description>Adds magic to Vintage Story.</description>
+    <title>LauncherGo</title>
+    <link>https://mods.vintagestory.at/show/mod/launchergo</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/launchergo#14065</guid>
+    <pubDate>Sat, 05 Dec 2026 11:00:11 -0000</pubDate>
+    <description>A Vintage Story server launcher built with Avalonia 12 + Semi.Avalonia.</description>
   </item>
   <item>
-    <title>KarinServerCLassLock&amp;Tweaks</title>
-    <link>https://mods.vintagestory.at/show/mod/11606</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/11606#11606</guid>
-    <pubDate>Fri, 04 Dec 2026 23:26:55 -0000</pubDate>
-    <description>Locks race-specific classes to their race and adds traits for the Karin Archipelago private server.</description>
+    <title>LTO Breeding Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltobreedingplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltobreedingplus#12609</guid>
+    <pubDate>Sat, 05 Dec 2026 10:58:29 -0000</pubDate>
+    <description>Animal husbandry: breeding bale zones, hearts, milk, manure and a rideable elk.</description>
   </item>
   <item>
-    <title>Temperature monitor</title>
-    <link>https://mods.vintagestory.at/show/mod/3605</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/3605#3605</guid>
-    <pubDate>Fri, 04 Dec 2026 22:48:53 -0000</pubDate>
-    <description>Automatically monitors and records minimum and maximum temperatures in the game world.</description>
+    <title>LTO Stamina Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltostaminaplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltostaminaplus#13232</guid>
+    <pubDate>Sat, 05 Dec 2026 10:57:53 -0000</pubDate>
+    <description>An immersive survival mod introducing fatigue, energy, and thirst management.</description>
   </item>
   <item>
-    <title>Advanced Tool Parts</title>
-    <link>https://mods.vintagestory.at/show/mod/advancedtoolparts</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/advancedtoolparts#11633</guid>
-    <pubDate>Fri, 04 Dec 2026 22:46:34 -0000</pubDate>
-    <description>Add handles and bindings to your tools to make them faster and last longer!</description>
+    <title>LTO Bank Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltobankplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltobankplus#13861</guid>
+    <pubDate>Sat, 05 Dec 2026 10:56:55 -0000</pubDate>
+    <description>The economy mod for the LTO server - Les Terres Oubliées: coins, wallet, market and rent.</description>
   </item>
   <item>
-    <title>Traders Overhaul</title>
-    <link>https://mods.vintagestory.at/show/mod/tradersoverhaul</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/tradersoverhaul#13657</guid>
-    <pubDate>Fri, 04 Dec 2026 22:23:23 -0000</pubDate>
-    <description>universal selling, archetype affinities, daily demand bonuses, anti-farm saturation, ...</description>
+    <title>LTO Cooking Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltocookingplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltocookingplus#12606</guid>
+    <pubDate>Sat, 05 Dec 2026 10:55:06 -0000</pubDate>
+    <description>+32 vegetables, +11 fruit trees, +7 shrubs, and a real kitchen to cook them all.</description>
   </item>
   <item>
-    <title>Seraph QoL</title>
-    <link>https://mods.vintagestory.at/show/mod/seraphqol</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/seraphqol#13656</guid>
-    <pubDate>Fri, 04 Dec 2026 22:10:55 -0000</pubDate>
-    <description>inventory sorting, locks &amp; refill, alloy calculator, radial menus, health bars, item tracking,...</description>
+    <title>LTO Lib plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltolibplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltolibplus#12550</guid>
+    <pubDate>Sat, 05 Dec 2026 10:54:22 -0000</pubDate>
+    <description>Library for LTO mods</description>
   </item>
   <item>
-    <title>fSkills</title>
-    <link>https://mods.vintagestory.at/show/mod/fskills</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fskills#13229</guid>
-    <pubDate>Fri, 04 Dec 2026 22:03:25 -0000</pubDate>
-    <description>A skill and XP mod to support fClasses for Fragments RP.</description>
-  </item>
-  <item>
-    <title>fClasses</title>
-    <link>https://mods.vintagestory.at/show/mod/fclasses</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fclasses#13228</guid>
-    <pubDate>Fri, 04 Dec 2026 22:00:54 -0000</pubDate>
-    <description>A complete class overhaul for Fragments RP</description>
-  </item>
-  <item>
-    <title>Pie Topping Patch</title>
-    <link>https://mods.vintagestory.at/show/mod/14055</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14055#14055</guid>
-    <pubDate>Fri, 04 Dec 2026 21:58:48 -0000</pubDate>
-    <description>Allows for fruit syrups and fruit gelatin can now top cheese, meat and vegetable pies.</description>
-  </item>
-  <item>
-    <title>vscomputer</title>
-    <link>https://mods.vintagestory.at/show/mod/vscomputer</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vscomputer#14032</guid>
-    <pubDate>Fri, 04 Dec 2026 21:39:53 -0000</pubDate>
-    <description>Vibecoded! VSComputers  Programmable computers for Vintage Story, inspired by ComputerCraft.</description>
+    <title>DragoniaQuests</title>
+    <link>https://mods.vintagestory.at/show/mod/10737</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/10737#10737</guid>
+    <pubDate>Sat, 05 Dec 2026 09:43:16 -0000</pubDate>
+    <description>Quests from server Dragonia from based on alegacy base.</description>
   </item>
   <item>
     <title>sandevistan</title>
     <link>https://mods.vintagestory.at/show/mod/sandevistan</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/sandevistan#14054</guid>
-    <pubDate>Fri, 04 Dec 2026 21:01:58 -0000</pubDate>
+    <pubDate>Sat, 05 Dec 2026 09:39:16 -0000</pubDate>
     <description>Sandevistan Activate a neck implant to slow down the whole world around you, with colored afterimage</description>
   </item>
   <item>
-    <title>Spec's Specialized Bags Revived</title>
-    <link>https://mods.vintagestory.at/show/mod/specializedbagsrevived</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/specializedbagsrevived#2920</guid>
-    <pubDate>Fri, 04 Dec 2026 20:46:03 -0000</pubDate>
-    <description>Specialty bags and pouches that only hold items related to their category.</description>
+    <title>Solaria's Solace Server Tweaks</title>
+    <link>https://mods.vintagestory.at/show/mod/10706</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/10706#10706</guid>
+    <pubDate>Sat, 05 Dec 2026 09:33:27 -0000</pubDate>
+    <description>A bunch of fixes and additions for the server.</description>
   </item>
   <item>
-    <title>Inventory Organizer</title>
-    <link>https://mods.vintagestory.at/show/mod/inventoryorganizer</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/inventoryorganizer#13918</guid>
-    <pubDate>Fri, 04 Dec 2026 20:42:48 -0000</pubDate>
-    <description>Every chest around you in one window, sorting, search, quick stack, locked slots, inventory tweaks.</description>
+    <title>Vintage Canvas</title>
+    <link>https://mods.vintagestory.at/show/mod/vintagecanvas</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintagecanvas#9406</guid>
+    <pubDate>Sat, 05 Dec 2026 09:31:44 -0000</pubDate>
+    <description>Craft canvases, mix paint, and use brushes to decorate your world!</description>
+  </item>
+  <item>
+    <title>FotSA Butchering Compat</title>
+    <link>https://mods.vintagestory.at/show/mod/fotsabutcheringcompat</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fotsabutcheringcompat#9501</guid>
+    <pubDate>Sat, 05 Dec 2026 08:35:42 -0000</pubDate>
+    <description>Butchering compatibility for FotSA mods</description>
+  </item>
+  <item>
+    <title>Alegacy Quest Framework</title>
+    <link>https://mods.vintagestory.at/show/mod/alegacyquestframework</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/alegacyquestframework#6609</guid>
+    <pubDate>Sat, 05 Dec 2026 08:22:01 -0000</pubDate>
+    <description>Alegacy Quest Framework is a full-featured quest and boss combat engine for Vintage Story.</description>
+  </item>
+  <item>
+    <title>Sirayne's Fantasy Structures</title>
+    <link>https://mods.vintagestory.at/show/mod/fantasystructures</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fantasystructures#11969</guid>
+    <pubDate>Sat, 05 Dec 2026 07:31:37 -0000</pubDate>
+    <description>Brings your worldgen to life with some of my atmospheric structures &amp; ruins.</description>
+  </item>
+  <item>
+    <title>picks_prospect_too</title>
+    <link>https://mods.vintagestory.at/show/mod/14068</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14068#14068</guid>
+    <pubDate>Sat, 05 Dec 2026 07:19:57 -0000</pubDate>
+    <description>simple mod</description>
+  </item>
+  <item>
+    <title>Seraph's Calendar</title>
+    <link>https://mods.vintagestory.at/show/mod/seraphscalendar</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/seraphscalendar#14041</guid>
+    <pubDate>Sat, 05 Dec 2026 06:10:24 -0000</pubDate>
+    <description>A vintage wall calendar: the month, day, year and time, live, and readable from across the room.</description>
+  </item>
+  <item>
+    <title>Modern Arsenal</title>
+    <link>https://mods.vintagestory.at/show/mod/modernarsenal</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/modernarsenal#13699</guid>
+    <pubDate>Sat, 05 Dec 2026 06:02:22 -0000</pubDate>
+    <description>Forge your rifle, cast your bullets, reload your brass. Every round simulated in flight.</description>
+  </item>
+  <item>
+    <title>Backrooms: Survival Story</title>
+    <link>https://mods.vintagestory.at/show/mod/backrooms</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/backrooms#12452</guid>
+    <pubDate>Sat, 05 Dec 2026 06:00:45 -0000</pubDate>
+    <description>Wake in the Backrooms with nothing. Scavenge, build a home. Make a life. 30+ levels, 35+ entities. </description>
+  </item>
+  <item>
+    <title>Better Fruit Press</title>
+    <link>https://mods.vintagestory.at/show/mod/10776</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/10776#10776</guid>
+    <pubDate>Sat, 05 Dec 2026 05:05:34 -0000</pubDate>
+    <description>Makes the fruit press quicker and allows squeezing over barrels.</description>
+  </item>
+  <item>
+    <title>Equus: Medieval Horses</title>
+    <link>https://mods.vintagestory.at/show/mod/equusdestrier</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/equusdestrier#9959</guid>
+    <pubDate>Sat, 05 Dec 2026 05:02:09 -0000</pubDate>
+    <description>Adds a medieval warhorse to the game that can be purchased from a new horse trader</description>
+  </item>
+  <item>
+    <title>Forge and Feast</title>
+    <link>https://mods.vintagestory.at/show/mod/forgeandfeast</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/forgeandfeast#13759</guid>
+    <pubDate>Sat, 05 Dec 2026 04:41:08 -0000</pubDate>
+    <description>Ranges, kilns, furnaces, retorts, potbelly stoves and smokers in four metal tiers, plus stovepipes.</description>
+  </item>
+  <item>
+    <title>Vintage Aging</title>
+    <link>https://mods.vintagestory.at/show/mod/vintageaging</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintageaging#10206</guid>
+    <pubDate>Sat, 05 Dec 2026 03:40:22 -0000</pubDate>
+    <description>Tracks player in-game age, applies a probabilistic death-roll system and lives system.</description>
   </item>
 </channel>
 </rss>
