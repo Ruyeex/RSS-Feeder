@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Tue, 08 Dec 2026 04:03:27 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:20:08 +0000</lastBuildDate>
   <item>
-    <title>GuildsNClaims</title>
-    <link>https://mods.vintagestory.at/show/mod/guildsnclaims</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/guildsnclaims#12232</guid>
-    <pubDate>Tue, 08 Dec 2026 04:03:17 -0000</pubDate>
-    <description>Guilds, Claims, per Chunk Controls and Audio for Admin Claims.</description>
+    <title>Dragonia Translations</title>
+    <link>https://mods.vintagestory.at/show/mod/10016</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/10016#10016</guid>
+    <pubDate>Tue, 08 Dec 2026 16:14:05 -0000</pubDate>
+    <description>Переводы и отредактированные переводы под стиль сервера. </description>
   </item>
   <item>
-    <title>QuestsNStories</title>
-    <link>https://mods.vintagestory.at/show/mod/questsnstories</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/questsnstories#14169</guid>
-    <pubDate>Tue, 08 Dec 2026 03:42:44 -0000</pubDate>
-    <description>Create, share, and complete personal and guild quests through configurable quest boards.</description>
+    <title>Weight System test Tweak for Mira's Server</title>
+    <link>https://mods.vintagestory.at/show/mod/14180</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14180#14180</guid>
+    <pubDate>Tue, 08 Dec 2026 16:07:14 -0000</pubDate>
+    <description>Weight System test Tweak for Mira's Server</description>
   </item>
   <item>
-    <title>Schrei's Simple Faction Framework</title>
-    <link>https://mods.vintagestory.at/show/mod/ssff</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ssff#14144</guid>
-    <pubDate>Tue, 08 Dec 2026 03:37:46 -0000</pubDate>
-    <description>A framework mod designed to allow servers to configure custom factions and currency sets.</description>
-  </item>
-  <item>
-    <title>Mages Guild</title>
-    <link>https://mods.vintagestory.at/show/mod/magesguild</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/magesguild#14168</guid>
-    <pubDate>Tue, 08 Dec 2026 03:31:46 -0000</pubDate>
-    <description>ALPHA, untested. A secret guild of NPC mages hiding in settlements. Needs Runelore.</description>
-  </item>
-  <item>
-    <title>Runelore</title>
-    <link>https://mods.vintagestory.at/show/mod/runelore</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/runelore#14167</guid>
-    <pubDate>Tue, 08 Dec 2026 03:31:15 -0000</pubDate>
-    <description>ALPHA, untested. Rune magic: ten schools, seven classes, necromancy. Fork of RuneStory (MIT).</description>
-  </item>
-  <item>
-    <title>Wyrmbond: Dragons, Lairs and Warbands</title>
-    <link>https://mods.vintagestory.at/show/mod/wyrmbond</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/wyrmbond#14165</guid>
-    <pubDate>Tue, 08 Dec 2026 03:30:59 -0000</pubDate>
-    <description>ALPHA, untested. Fantasy Creatures Reborn add-on: tame and ride dragons, dragon lairs, ork clans.</description>
-  </item>
-  <item>
-    <title>War Beasts</title>
-    <link>https://mods.vintagestory.at/show/mod/warbeasts</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/warbeasts#14164</guid>
-    <pubDate>Tue, 08 Dec 2026 03:30:29 -0000</pubDate>
-    <description>ALPHA, untested. Rideable wargs and war boars: wild packs, taming, breeding, saddles and bridles.</description>
-  </item>
-  <item>
-    <title>The Murmur</title>
-    <link>https://mods.vintagestory.at/show/mod/murmur</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/murmur#14152</guid>
-    <pubDate>Tue, 08 Dec 2026 03:29:57 -0000</pubDate>
-    <description>A spreading fungal hive-mind that rots the soil, takes the beasts, and only dies to fire. Alpha.</description>
-  </item>
-  <item>
-    <title>Sun's Out, Scum's Out</title>
-    <link>https://mods.vintagestory.at/show/mod/sunsoutscumsout</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/sunsoutscumsout#14166</guid>
-    <pubDate>Tue, 08 Dec 2026 03:28:55 -0000</pubDate>
-    <description>Monsters burn in sunlight. Less obnoxious combat, automatic loot drops, better loot.</description>
-  </item>
-  <item>
-    <title>The Holy Order (AI knight faction)</title>
-    <link>https://mods.vintagestory.at/show/mod/holyorder</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/holyorder#14151</guid>
-    <pubDate>Tue, 08 Dec 2026 03:28:54 -0000</pubDate>
-    <description>An AI-run faction of xenophobic holy knights that gathers, builds and fights. Alpha, untested.</description>
-  </item>
-  <item>
-    <title>Pause Mute</title>
-    <link>https://mods.vintagestory.at/show/mod/pausemute</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/pausemute#14163</guid>
-    <pubDate>Tue, 08 Dec 2026 03:14:06 -0000</pubDate>
-    <description>Mutes all game sound while the Escape menu is open and fades it back in when you close it.</description>
-  </item>
-  <item>
-    <title>Crafting Additions/TPTools (FORK) 1.0.2</title>
-    <link>https://mods.vintagestory.at/show/mod/14126</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14126#14126</guid>
-    <pubDate>Tue, 08 Dec 2026 03:12:53 -0000</pubDate>
-    <description>Adds recipes to items currently missing recipes.</description>
-  </item>
-  <item>
-    <title>Shift Sweep</title>
-    <link>https://mods.vintagestory.at/show/mod/shiftsweep</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/shiftsweep#14162</guid>
-    <pubDate>Tue, 08 Dec 2026 03:12:44 -0000</pubDate>
-    <description>Hold Shift and drag over slots to shift-click every stack you pass, between bag and chest.</description>
-  </item>
-  <item>
-    <title>Mod Settings Hub</title>
-    <link>https://mods.vintagestory.at/show/mod/modsettingshub</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/modsettingshub#14161</guid>
-    <pubDate>Tue, 08 Dec 2026 03:10:29 -0000</pubDate>
-    <description>One settings menu for your mods on the Delete key, plus an FPS counter and key list.</description>
-  </item>
-  <item>
-    <title>Lanterns Are Lighters [Rewritten]</title>
-    <link>https://mods.vintagestory.at/show/mod/3716</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/3716#3716</guid>
-    <pubDate>Tue, 08 Dec 2026 02:27:58 -0000</pubDate>
-    <description>Lantern is lighter, it just is. Now better.</description>
-  </item>
-  <item>
-    <title>Regalia of the Ashen Sun</title>
-    <link>https://mods.vintagestory.at/show/mod/ashenregalia</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ashenregalia#14150</guid>
-    <pubDate>Tue, 08 Dec 2026 02:24:00 -0000</pubDate>
-    <description>Templar-style surcoats, mantles, robes, coifs and banners. Cosmetic only. Alpha, untested.</description>
-  </item>
-  <item>
-    <title>Mining Expanded</title>
-    <link>https://mods.vintagestory.at/show/mod/miningexpanded</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/miningexpanded#12882</guid>
-    <pubDate>Tue, 08 Dec 2026 02:13:45 -0000</pubDate>
-    <description>Mine air and ventilation, firedamp, dust, blasting, ore quality, cribs and miner's hard hats.</description>
-  </item>
-  <item>
-    <title>Advanced Research</title>
-    <link>https://mods.vintagestory.at/show/mod/advancedresearch</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/advancedresearch#12885</guid>
-    <pubDate>Tue, 08 Dec 2026 01:59:10 -0000</pubDate>
-    <description>Learn recipes from lore books and research them at a desk, with Minesweeper and 15 vanilla books.</description>
-  </item>
-  <item>
-    <title>Bottom's Up FIX A Culinary Artillery</title>
-    <link>https://mods.vintagestory.at/show/mod/bottomsupfix</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/bottomsupfix#14159</guid>
-    <pubDate>Tue, 08 Dec 2026 01:54:05 -0000</pubDate>
-    <description>A compatibility update to the Bottom's Up! mod so the recipe's work with A Culinary Artillery </description>
-  </item>
-  <item>
-    <title>Shader Bridge</title>
-    <link>https://mods.vintagestory.at/show/mod/shadersbridge</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/shadersbridge#13915</guid>
-    <pubDate>Tue, 08 Dec 2026 01:12:32 -0000</pubDate>
-    <description>reads shaders written for MC and adapts them to the VS pipeline</description>
-  </item>
-  <item>
-    <title>Trader Transport</title>
-    <link>https://mods.vintagestory.at/show/mod/tradertransport</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/tradertransport#14158</guid>
-    <pubDate>Tue, 08 Dec 2026 01:11:51 -0000</pubDate>
-    <description>Teleport with your local trader.</description>
-  </item>
-  <item>
-    <title>Quartermaster</title>
-    <link>https://mods.vintagestory.at/show/mod/9908</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/9908#9908</guid>
-    <pubDate>Tue, 08 Dec 2026 00:15:11 -0000</pubDate>
-    <description>Manage local inventory stored in trunks, chests, vessels and crates from one desk.</description>
-  </item>
-  <item>
-    <title>Specialized Classes</title>
-    <link>https://mods.vintagestory.at/show/mod/specializedclasses</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/specializedclasses#6998</guid>
-    <pubDate>Mon, 07 Dec 2026 23:34:28 -0000</pubDate>
-    <description>15 new classes that are the best in their fields by a large margin, with major but specific buffs</description>
-  </item>
-  <item>
-    <title>Livestock Tweaks for Mira Server</title>
-    <link>https://mods.vintagestory.at/show/mod/13672</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13672#13672</guid>
-    <pubDate>Mon, 07 Dec 2026 22:56:15 -0000</pubDate>
-    <description>Just tweaking some livestock and aminals</description>
+    <title>Evenfall Server Patches</title>
+    <link>https://mods.vintagestory.at/show/mod/12676</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12676#12676</guid>
+    <pubDate>Tue, 08 Dec 2026 15:49:41 -0000</pubDate>
+    <description>Compatibility and customization pack for the Evenfall server</description>
   </item>
   <item>
     <title>Serverfixes for Miraserver</title>
     <link>https://mods.vintagestory.at/show/mod/12127</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12127#12127</guid>
-    <pubDate>Mon, 07 Dec 2026 22:56:04 -0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 15:17:59 -0000</pubDate>
     <description>My personal server fixes for small issues and errors</description>
   </item>
   <item>
-    <title>Controlling</title>
-    <link>https://mods.vintagestory.at/show/mod/controlling</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/controlling#14122</guid>
-    <pubDate>Mon, 07 Dec 2026 22:48:23 -0000</pubDate>
-    <description>View and edit your keybinds on a keyboard map.</description>
+    <title>Weather &amp; Temporal Storm Forecast</title>
+    <link>https://mods.vintagestory.at/show/mod/13826</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13826#13826</guid>
+    <pubDate>Tue, 08 Dec 2026 15:10:52 -0000</pubDate>
+    <description>Client-side HUD showing time to next temporal storm and current rift activity, works on any server.</description>
   </item>
   <item>
-    <title>RoyDdraig's Patch</title>
-    <link>https://mods.vintagestory.at/show/mod/12137</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12137#12137</guid>
-    <pubDate>Mon, 07 Dec 2026 22:36:27 -0000</pubDate>
-    <description>Patch for compatibility for private server</description>
+    <title>Quartermaster</title>
+    <link>https://mods.vintagestory.at/show/mod/9908</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/9908#9908</guid>
+    <pubDate>Tue, 08 Dec 2026 14:49:33 -0000</pubDate>
+    <description>Manage local inventory stored in trunks, chests, vessels and crates from one desk.</description>
   </item>
   <item>
-    <title>Vintage Engineering</title>
-    <link>https://mods.vintagestory.at/show/mod/vintageengineering</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintageengineering#1978</guid>
-    <pubDate>Mon, 07 Dec 2026 21:18:01 -0000</pubDate>
-    <description>Late-game Tech and automation mod.</description>
+    <title>Null Skills</title>
+    <link>https://mods.vintagestory.at/show/mod/nullskills</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nullskills#12660</guid>
+    <pubDate>Tue, 08 Dec 2026 14:43:42 -0000</pubDate>
+    <description>A maintained fork of XLib and XSkills for 1.22: thirteen skill trees, 185 abilities.</description>
   </item>
   <item>
-    <title>Better Pyrolysis</title>
-    <link>https://mods.vintagestory.at/show/mod/10228</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/10228#10228</guid>
-    <pubDate>Mon, 07 Dec 2026 21:12:52 -0000</pubDate>
-    <description>Adds several new features regarding pyrolyzing different fuels in coke ovens.</description>
+    <title>Null Smithy</title>
+    <link>https://mods.vintagestory.at/show/mod/nullsmithy</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nullsmithy#12658</guid>
+    <pubDate>Tue, 08 Dec 2026 14:43:38 -0000</pubDate>
+    <description>Makes the smith load-bearing: every metal tool needs a seasoned haft and a forged rivet.</description>
+  </item>
+  <item>
+    <title>Null Lockdown</title>
+    <link>https://mods.vintagestory.at/show/mod/nulllockdown</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nulllockdown#11865</guid>
+    <pubDate>Tue, 08 Dec 2026 14:43:35 -0000</pubDate>
+    <description>Hardcore navigation: no world map, no coordinate readouts, and the server-side leaks closed too.</description>
+  </item>
+  <item>
+    <title>Null Compass</title>
+    <link>https://mods.vintagestory.at/show/mod/nullcompass</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nullcompass#11863</guid>
+    <pubDate>Tue, 08 Dec 2026 14:43:33 -0000</pubDate>
+    <description>Four compasses and a temporal beacon that can be attuned. Bearings, never positions.</description>
+  </item>
+  <item>
+    <title>Null Claims</title>
+    <link>https://mods.vintagestory.at/show/mod/nullclaims</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nullclaims#11867</guid>
+    <pubDate>Tue, 08 Dec 2026 14:43:30 -0000</pubDate>
+    <description>Land claiming without commands: one hotkey opens a window that drives vanilla's own claim system.</description>
+  </item>
+  <item>
+    <title>Null Cartography</title>
+    <link>https://mods.vintagestory.at/show/mod/nullcartography</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nullcartography#11877</guid>
+    <pubDate>Tue, 08 Dec 2026 14:43:28 -0000</pubDate>
+    <description>Survey the land by hand and draw your own charts. Pixels and bearings, never coordinates.</description>
+  </item>
+  <item>
+    <title>Null Arts</title>
+    <link>https://mods.vintagestory.at/show/mod/nullarts</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nullarts#12659</guid>
+    <pubDate>Tue, 08 Dec 2026 14:43:25 -0000</pubDate>
+    <description>The breeding ladder for the four crops it never covered: fennel, cassava, pineapple, licorice.</description>
+  </item>
+  <item>
+    <title>LTO Breeding Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltobreedingplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltobreedingplus#12609</guid>
+    <pubDate>Tue, 08 Dec 2026 14:41:45 -0000</pubDate>
+    <description>Animal husbandry: breeding bale zones, hearts, milk, manure and a rideable elk.</description>
+  </item>
+  <item>
+    <title>LTO Stamina Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltostaminaplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltostaminaplus#13232</guid>
+    <pubDate>Tue, 08 Dec 2026 14:41:14 -0000</pubDate>
+    <description>An immersive survival mod introducing fatigue, energy, and thirst management.</description>
+  </item>
+  <item>
+    <title>LTO Cooking Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltocookingplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltocookingplus#12606</guid>
+    <pubDate>Tue, 08 Dec 2026 14:40:31 -0000</pubDate>
+    <description>+32 vegetables, +11 fruit trees, +7 shrubs, and a real kitchen to cook them all.</description>
+  </item>
+  <item>
+    <title>LTO Essential Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltoessentialplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltoessentialplus#13227</guid>
+    <pubDate>Tue, 08 Dec 2026 14:39:41 -0000</pubDate>
+    <description>A QoL mod enhancing survival with useful tools and improved convenience.</description>
+  </item>
+  <item>
+    <title>LTO Farming Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltofarmingplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltofarmingplus#12605</guid>
+    <pubDate>Tue, 08 Dec 2026 14:39:08 -0000</pubDate>
+    <description>Farming with a plan: seed genetics, crossbreeding, irrigation, flax, bees and scarecrows.</description>
+  </item>
+  <item>
+    <title>LTO BlackSmith Plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltoblacksmithplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltoblacksmithplus#11958</guid>
+    <pubDate>Tue, 08 Dec 2026 14:38:33 -0000</pubDate>
+    <description>Toolsmith + Smithing Plus + Weaponsmith and more — a full blacksmithing overhaul.</description>
+  </item>
+  <item>
+    <title>LTO Lib plus</title>
+    <link>https://mods.vintagestory.at/show/mod/ltolibplus</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ltolibplus#12550</guid>
+    <pubDate>Tue, 08 Dec 2026 14:37:39 -0000</pubDate>
+    <description>Library for LTO mods</description>
+  </item>
+  <item>
+    <title>fSkills</title>
+    <link>https://mods.vintagestory.at/show/mod/fskills</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fskills#13229</guid>
+    <pubDate>Tue, 08 Dec 2026 14:34:08 -0000</pubDate>
+    <description>A skill and XP mod to support fClasses for Fragments RP.</description>
+  </item>
+  <item>
+    <title>TSearch</title>
+    <link>https://mods.vintagestory.at/show/mod/tsearch</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/tsearch#10450</guid>
+    <pubDate>Tue, 08 Dec 2026 14:21:31 -0000</pubDate>
+    <description>Press T on any item in your inventory or handbook to highlight nearby containers holding it.</description>
+  </item>
+  <item>
+    <title>Raccoon Taming</title>
+    <link>https://mods.vintagestory.at/show/mod/raccoontaming</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/raccoontaming#5660</guid>
+    <pubDate>Tue, 08 Dec 2026 13:55:08 -0000</pubDate>
+    <description>Does what the title says. Requires PetAI</description>
+  </item>
+  <item>
+    <title>Emotes</title>
+    <link>https://mods.vintagestory.at/show/mod/emotes</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/emotes#8235</guid>
+    <pubDate>Tue, 08 Dec 2026 13:50:13 -0000</pubDate>
+    <description>Adds more custom emotes to the game.</description>
+  </item>
+  <item>
+    <title>Eventide Claims</title>
+    <link>https://mods.vintagestory.at/show/mod/frontierclaimsmap</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/frontierclaimsmap#10850</guid>
+    <pubDate>Tue, 08 Dec 2026 13:28:48 -0000</pubDate>
+    <description>Claim maps, settlements, and access permissions for the Eventide server.</description>
+  </item>
+  <item>
+    <title>Opttage IA</title>
+    <link>https://mods.vintagestory.at/show/mod/opttageia</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/opttageia#13933</guid>
+    <pubDate>Tue, 08 Dec 2026 12:36:00 -0000</pubDate>
+    <description>Wildlife that lives like in nature: packs, dens, territory and reactions true to each species</description>
+  </item>
+  <item>
+    <title>fragTweaks</title>
+    <link>https://mods.vintagestory.at/show/mod/13269</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13269#13269</guid>
+    <pubDate>Tue, 08 Dec 2026 12:05:31 -0000</pubDate>
+    <description>various mod tweaks and overwrites utilized on Fragments RP</description>
+  </item>
+  <item>
+    <title>Threnkal</title>
+    <link>https://mods.vintagestory.at/show/mod/threnkal</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/threnkal#10944</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:12 -0000</pubDate>
+    <description>A race of cow folks based on minotaurs and taurens from WoW.</description>
   </item>
   <item>
     <title>Big Boards Billboards signs</title>
     <link>https://mods.vintagestory.at/show/mod/bigboards</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/bigboards#2796</guid>
-    <pubDate>Mon, 07 Dec 2026 20:59:52 -0000</pubDate>
+    <pubDate>Tue, 08 Dec 2026 11:40:14 -0000</pubDate>
     <description>Just simple mod to add billboard 3x5, bigboard 3x3 and 3x2 to the game</description>
+  </item>
+  <item>
+    <title>HideCreatorNameOnBoat</title>
+    <link>https://mods.vintagestory.at/show/mod/14177</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14177#14177</guid>
+    <pubDate>Tue, 08 Dec 2026 11:33:49 -0000</pubDate>
+    <description>Hides the creator name shown when looking at a boat.</description>
   </item>
 </channel>
 </rss>
