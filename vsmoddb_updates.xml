@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Wed, 09 Dec 2026 16:04:35 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 06:35:41 +0000</lastBuildDate>
   <item>
-    <title>Evenfall Server Patches</title>
-    <link>https://mods.vintagestory.at/show/mod/12676</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12676#12676</guid>
-    <pubDate>Wed, 09 Dec 2026 15:52:02 -0000</pubDate>
-    <description>Compatibility and customization pack for the Evenfall server</description>
+    <title>Window Display - Patches</title>
+    <link>https://mods.vintagestory.at/show/mod/windowdisplaypatches</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/windowdisplaypatches#10532</guid>
+    <pubDate>Thu, 10 Dec 2026 06:15:22 -0000</pubDate>
+    <description>Used to add custom transforms and to enable the particles of items on display</description>
   </item>
   <item>
-    <title>Condensation</title>
-    <link>https://mods.vintagestory.at/show/mod/condensation</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/condensation#14111</guid>
-    <pubDate>Wed, 09 Dec 2026 15:44:33 -0000</pubDate>
-    <description>Rain, frost, puddles and ice on your windows. A client-side weather mod for glass.</description>
+    <title>Window Display</title>
+    <link>https://mods.vintagestory.at/show/mod/windowdisplay</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/windowdisplay#10488</guid>
+    <pubDate>Thu, 10 Dec 2026 06:14:33 -0000</pubDate>
+    <description>Adds various styles of windows and allows items to be placed on them</description>
   </item>
   <item>
-    <title>Opttage IA</title>
-    <link>https://mods.vintagestory.at/show/mod/opttageia</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/opttageia#13933</guid>
-    <pubDate>Wed, 09 Dec 2026 15:27:57 -0000</pubDate>
-    <description>Wildlife that lives like in nature: packs, dens, territory and reactions true to each species</description>
+    <title>Glass Display Shelves</title>
+    <link>https://mods.vintagestory.at/show/mod/glassdisplayshelves</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/glassdisplayshelves#12427</guid>
+    <pubDate>Thu, 10 Dec 2026 06:13:39 -0000</pubDate>
+    <description>Adds glass display shelves with metal supports, uses Universal Display Lib.</description>
   </item>
   <item>
-    <title>Realistic greenhouse</title>
-    <link>https://mods.vintagestory.at/show/mod/14097</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14097#14097</guid>
-    <pubDate>Wed, 09 Dec 2026 15:26:51 -0000</pubDate>
-    <description>Changes the vanilla +5 temperature modifier for greenhouse into a dynamic calculation.</description>
+    <title>Aegis</title>
+    <link>https://mods.vintagestory.at/show/mod/aegis</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/aegis#12213</guid>
+    <pubDate>Thu, 10 Dec 2026 05:57:54 -0000</pubDate>
+    <description>The client mod for Aegis Networks servers</description>
   </item>
   <item>
-    <title>Grid View Is Back!</title>
-    <link>https://mods.vintagestory.at/show/mod/3930</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/3930#3930</guid>
-    <pubDate>Wed, 09 Dec 2026 15:18:45 -0000</pubDate>
-    <description>Client tool for rendering grids.</description>
+    <title>FragmentsGlassmaking</title>
+    <link>https://mods.vintagestory.at/show/mod/13080</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13080#13080</guid>
+    <pubDate>Thu, 10 Dec 2026 05:39:21 -0000</pubDate>
+    <description>Server modifications to the Glassmaking mod</description>
   </item>
   <item>
-    <title>Optimum - High-performance client software.</title>
-    <link>https://mods.vintagestory.at/show/mod/optimum</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/optimum#9833</guid>
-    <pubDate>Wed, 09 Dec 2026 14:48:46 -0000</pubDate>
-    <description>A patched client runtime for smoother Vintage Story frames.</description>
+    <title>Collector's Display Cases</title>
+    <link>https://mods.vintagestory.at/show/mod/collectorsdisplaycases</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/collectorsdisplaycases#13963</guid>
+    <pubDate>Thu, 10 Dec 2026 05:36:54 -0000</pubDate>
+    <description>Skyrim inspred display cases, uses the Universal Display Lib</description>
   </item>
   <item>
-    <title>Umfum's Odd Things</title>
-    <link>https://mods.vintagestory.at/show/mod/umfumsoddthings</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/umfumsoddthings#14200</guid>
-    <pubDate>Wed, 09 Dec 2026 14:05:54 -0000</pubDate>
-    <description>All Umfum's Odd Things in one mod.</description>
+    <title>Stone Pickaxes Fork</title>
+    <link>https://mods.vintagestory.at/show/mod/14243</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14243#14243</guid>
+    <pubDate>Thu, 10 Dec 2026 05:35:32 -0000</pubDate>
+    <description>Fork of MCB: Stone Pickaxes updated to 1.22.7</description>
   </item>
   <item>
-    <title>Cascadian's Constructs</title>
-    <link>https://mods.vintagestory.at/show/mod/14206</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14206#14206</guid>
-    <pubDate>Wed, 09 Dec 2026 14:05:41 -0000</pubDate>
-    <description>Buildable things for homes, farms, workshops, and towns.</description>
+    <title>Universal Display Lib</title>
+    <link>https://mods.vintagestory.at/show/mod/universaldisplaylib</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/universaldisplaylib#10487</guid>
+    <pubDate>Thu, 10 Dec 2026 05:34:06 -0000</pubDate>
+    <description>The Lib has changed to be more than just windows so other modders can use it</description>
   </item>
   <item>
-    <title>Cascadian's Admin Tools</title>
-    <link>https://mods.vintagestory.at/show/mod/casadmintools</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/casadmintools#14198</guid>
-    <pubDate>Wed, 09 Dec 2026 14:05:08 -0000</pubDate>
-    <description>Server tweaks, configuration setting, disasters, and more!</description>
+    <title>Wilderlands Adjustments</title>
+    <link>https://mods.vintagestory.at/show/mod/7320</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/7320#7320</guid>
+    <pubDate>Thu, 10 Dec 2026 05:28:49 -0000</pubDate>
+    <description>A repository for a number of configurable values to adjust base game and Wilderlands mods content.</description>
   </item>
   <item>
-    <title>Sailor Locust</title>
-    <link>https://mods.vintagestory.at/show/mod/sailorlocust</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/sailorlocust#13599</guid>
-    <pubDate>Wed, 09 Dec 2026 14:05:02 -0000</pubDate>
-    <description>A tamed locust takes the helm of a boat and sails it between named docks, past buoys you place.</description>
+    <title>Dragonology</title>
+    <link>https://mods.vintagestory.at/show/mod/dragonology</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/dragonology#12537</guid>
+    <pubDate>Thu, 10 Dec 2026 05:04:35 -0000</pubDate>
+    <description>Wyvern mod designed to feel like a vanilla addition including dragon armour &amp; wild dragon nests.</description>
   </item>
   <item>
-    <title>Umfum's Odd Things: Uncle's Still</title>
-    <link>https://mods.vintagestory.at/show/mod/unclesstill</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/unclesstill#14199</guid>
-    <pubDate>Wed, 09 Dec 2026 14:00:26 -0000</pubDate>
-    <description>Time to build a proper still, the kind your uncle keeps in the shed.</description>
+    <title>Mod Settings Hub</title>
+    <link>https://mods.vintagestory.at/show/mod/modsettingshub</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/modsettingshub#14161</guid>
+    <pubDate>Thu, 10 Dec 2026 04:56:20 -0000</pubDate>
+    <description>One settings menu for your mods on the Delete key, plus an FPS counter, key list and light overlay.</description>
   </item>
   <item>
-    <title>Cascadian's Settlements</title>
-    <link>https://mods.vintagestory.at/show/mod/cassettlements</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cassettlements#14213</guid>
-    <pubDate>Wed, 09 Dec 2026 13:55:43 -0000</pubDate>
-    <description>Villages to populate the world: both lived-in human towns and haunted undead ones.</description>
+    <title>Opine Upon Dark Pine</title>
+    <link>https://mods.vintagestory.at/show/mod/opineupondarkpine</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/opineupondarkpine#12772</guid>
+    <pubDate>Thu, 10 Dec 2026 04:55:19 -0000</pubDate>
+    <description>Adds a Dark Pine tree to the worldgen using textures (with permission) from whomp's Opine Upon Pine </description>
   </item>
   <item>
-    <title>Cascadian's Villagers</title>
-    <link>https://mods.vintagestory.at/show/mod/casvillagers</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/casvillagers#14212</guid>
-    <pubDate>Wed, 09 Dec 2026 13:48:24 -0000</pubDate>
-    <description>Populate the world: villagers, tribes, settlements, shops, and money.</description>
+    <title>1.23 Backport</title>
+    <link>https://mods.vintagestory.at/show/mod/123backport</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/123backport#13662</guid>
+    <pubDate>Thu, 10 Dec 2026 04:17:48 -0000</pubDate>
+    <description>Backports some things from 1.23 to 1.22 for servers that cannot update.</description>
   </item>
   <item>
-    <title>MathmonnierEvent Lib</title>
-    <link>https://mods.vintagestory.at/show/mod/13934</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13934#13934</guid>
-    <pubDate>Wed, 09 Dec 2026 13:44:22 -0000</pubDate>
-    <description>Shared base of the MathmonnierEvent mods: écus, code padlock, trash bin, staff wand and signals.</description>
+    <title>Matrix Bridge</title>
+    <link>https://mods.vintagestory.at/show/mod/matrixbridge</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/matrixbridge#13877</guid>
+    <pubDate>Thu, 10 Dec 2026 03:54:05 -0000</pubDate>
+    <description>A Matrix chat bridge to bring discord-like chat bridging to Matrix instances.</description>
   </item>
   <item>
-    <title>MathmonnierEvent Adventure</title>
-    <link>https://mods.vintagestory.at/show/mod/13935</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13935#13935</guid>
-    <pubDate>Wed, 09 Dec 2026 13:41:08 -0000</pubDate>
-    <description>In-game NPC and quest editor: routes, reactions, staging, escorts, key and signal doors.</description>
+    <title>Ingot mold - Vanilla friendly</title>
+    <link>https://mods.vintagestory.at/show/mod/14241</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14241#14241</guid>
+    <pubDate>Thu, 10 Dec 2026 03:39:32 -0000</pubDate>
+    <description>Vanilla like ingot mold</description>
   </item>
   <item>
-    <title>MathmonnierEvent Trade</title>
-    <link>https://mods.vintagestory.at/show/mod/13954</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13954#13954</guid>
-    <pubDate>Wed, 09 Dec 2026 13:36:32 -0000</pubDate>
-    <description>A tavern keeper with a shared food counter and a fully configurable merchant.</description>
+    <title>Banished Enemies</title>
+    <link>https://mods.vintagestory.at/show/mod/banishedenemies</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/banishedenemies#14240</guid>
+    <pubDate>Thu, 10 Dec 2026 03:35:12 -0000</pubDate>
+    <description>Banish drifters, wolves or any creature from your world, by command or with a switch.</description>
   </item>
   <item>
-    <title>Fragments Pottery Glazing</title>
-    <link>https://mods.vintagestory.at/show/mod/fpotteryglazing</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fpotteryglazing#14211</guid>
-    <pubDate>Wed, 09 Dec 2026 13:35:03 -0000</pubDate>
-    <description>Makes the vanilla glazed vessels, planters and flowerpots craftable by glazing raw pottery</description>
+    <title>Temporal Torch</title>
+    <link>https://mods.vintagestory.at/show/mod/temporaltorch</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/temporaltorch#14231</guid>
+    <pubDate>Thu, 10 Dec 2026 03:31:34 -0000</pubDate>
+    <description>A blue torch that water can't put out. Light a firepit with it for a cold blue respawn fire.</description>
   </item>
   <item>
-    <title>Cascadian's Creatures</title>
-    <link>https://mods.vintagestory.at/show/mod/cascreatures</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cascreatures#14210</guid>
-    <pubDate>Wed, 09 Dec 2026 13:34:22 -0000</pubDate>
-    <description>Configurable monsters that come through custom rifts. The sea is alive with new species.</description>
+    <title>Fun With Ropes! Ziplines, Bridges &amp; More</title>
+    <link>https://mods.vintagestory.at/show/mod/14239</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14239#14239</guid>
+    <pubDate>Thu, 10 Dec 2026 02:51:48 -0000</pubDate>
+    <description>Zipline, climb and bridge gaps with ropes, pitons and stick anchors.</description>
   </item>
   <item>
-    <title>Cascadian's Compatibility Mod</title>
-    <link>https://mods.vintagestory.at/show/mod/cascomp</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cascomp#14204</guid>
-    <pubDate>Wed, 09 Dec 2026 12:43:06 -0000</pubDate>
-    <description>Small patches that make other authors' mods work together in The Settler's Guild.</description>
+    <title>Bunny's Road Works</title>
+    <link>https://mods.vintagestory.at/show/mod/roadworks</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/roadworks#775</guid>
+    <pubDate>Thu, 10 Dec 2026 02:25:21 -0000</pubDate>
+    <description>Adds tiered roads with speed bonus, paving tool, ramps and road trader</description>
   </item>
   <item>
-    <title>Cascadian's Community</title>
-    <link>https://mods.vintagestory.at/show/mod/cascommunity</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cascommunity#14203</guid>
-    <pubDate>Wed, 09 Dec 2026 12:38:48 -0000</pubDate>
-    <description>What players see of each other, and a few ways to look after each other.</description>
+    <title>Fragments Coffin Lock</title>
+    <link>https://mods.vintagestory.at/show/mod/fcoffinlock</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fcoffinlock#14238</guid>
+    <pubDate>Thu, 10 Dec 2026 02:25:14 -0000</pubDate>
+    <description>Server-side mod that prevents players from loading iron ingots or fuel into stone coffins</description>
   </item>
   <item>
-    <title>Cascadian's Collection</title>
-    <link>https://mods.vintagestory.at/show/mod/cascollection</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cascollection#14201</guid>
-    <pubDate>Wed, 09 Dec 2026 12:21:19 -0000</pubDate>
-    <description>A big pack of new things to wear, grow, forge, brew, and smoke.</description>
+    <title>Rift Closer</title>
+    <link>https://mods.vintagestory.at/show/mod/riftcloser</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/riftcloser#14236</guid>
+    <pubDate>Thu, 10 Dec 2026 01:44:06 -0000</pubDate>
+    <description>Hold right-click on a temporal rift with a temporal gear to close it for good.</description>
   </item>
   <item>
-    <title>fStats</title>
-    <link>https://mods.vintagestory.at/show/mod/fstats</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fstats#13230</guid>
-    <pubDate>Wed, 09 Dec 2026 12:13:33 -0000</pubDate>
-    <description>A stat library for use with fClasses and fSkills.</description>
+    <title>LogicalNerfs</title>
+    <link>https://mods.vintagestory.at/show/mod/13980</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13980#13980</guid>
+    <pubDate>Thu, 10 Dec 2026 01:29:55 -0000</pubDate>
+    <description>nerfs direction/time cues, chisel/logoff/overlay exploits, compats dozens of survival-relevant mods</description>
   </item>
   <item>
-    <title>VSRP Bridge Client</title>
-    <link>https://mods.vintagestory.at/show/mod/vsrpbridgeclient</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vsrpbridgeclient#12877</guid>
-    <pubDate>Wed, 09 Dec 2026 11:50:48 -0000</pubDate>
-    <description>A companion mod for the VSRP Bridge mod.</description>
+    <title>The Witching Way</title>
+    <link>https://mods.vintagestory.at/show/mod/thewitchingway</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/thewitchingway#12917</guid>
+    <pubDate>Thu, 10 Dec 2026 01:18:59 -0000</pubDate>
+    <description>Bringing magical practice into Vintage Story through meaningful mechanics and subtle progression.</description>
   </item>
   <item>
-    <title>VSRP Bridge</title>
-    <link>https://mods.vintagestory.at/show/mod/vsrpbridge</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vsrpbridge#13761</guid>
-    <pubDate>Wed, 09 Dec 2026 11:50:36 -0000</pubDate>
-    <description>A server-side mod that works alongside the VSRP Manager Discord bot.</description>
+    <title>fCombatBalance</title>
+    <link>https://mods.vintagestory.at/show/mod/13266</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13266#13266</guid>
+    <pubDate>Thu, 10 Dec 2026 01:10:56 -0000</pubDate>
+    <description>Combat and Item Balance for Fragments RP.</description>
   </item>
   <item>
-    <title>Polymorph - Recipe conflict selector</title>
-    <link>https://mods.vintagestory.at/show/mod/polymorph</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/polymorph#12593</guid>
-    <pubDate>Wed, 09 Dec 2026 09:45:12 -0000</pubDate>
-    <description>Choose which recipe the survival crafting grid uses when several match.</description>
+    <title>Easier Lanterns</title>
+    <link>https://mods.vintagestory.at/show/mod/14232</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14232#14232</guid>
+    <pubDate>Thu, 10 Dec 2026 00:31:17 -0000</pubDate>
+    <description>Simple change to lantern recipe to make them easier to craft</description>
   </item>
   <item>
-    <title>Ashes &amp; Embers</title>
-    <link>https://mods.vintagestory.at/show/mod/ashesandembers</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ashesandembers#14071</guid>
-    <pubDate>Wed, 09 Dec 2026 07:12:51 -0000</pubDate>
-    <description>Fire leaves charred wood, ash and embers. Climate-driven wildfires, collapse and regrowth. </description>
+    <title>xSkills Fork (Evenfall)</title>
+    <link>https://mods.vintagestory.at/show/mod/14222</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14222#14222</guid>
+    <pubDate>Wed, 09 Dec 2026 23:40:28 -0000</pubDate>
+    <description>xSkills Fork for the Evenfall server</description>
   </item>
   <item>
-    <title>Fragmented Architecture</title>
-    <link>https://mods.vintagestory.at/show/mod/fragarch</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fragarch#13563</guid>
-    <pubDate>Wed, 09 Dec 2026 06:24:53 -0000</pubDate>
-    <description>Unofficial mod that adds custom regional furniture and architecture blocks for the Fragments server.</description>
+    <title>Rising Rifts</title>
+    <link>https://mods.vintagestory.at/show/mod/risingrifts</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/risingrifts#14229</guid>
+    <pubDate>Wed, 09 Dec 2026 23:29:45 -0000</pubDate>
+    <description>Rift activity builds up: calm after each temporal storm, rising step by step toward the next one.</description>
   </item>
   <item>
-    <title>Handbook &amp; Craft Optimizer.</title>
-    <link>https://mods.vintagestory.at/show/mod/handbookcraftoptimizer</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/handbookcraftoptimizer#12626</guid>
-    <pubDate>Wed, 09 Dec 2026 05:49:45 -0000</pubDate>
-    <description>Find recipes fast, discover what uses each ingredient, and reduce crafting-grid lag.</description>
+    <title>CacheFahrenheit</title>
+    <link>https://mods.vintagestory.at/show/mod/cachefahrenheit</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cachefahrenheit#14018</guid>
+    <pubDate>Wed, 09 Dec 2026 22:51:56 -0000</pubDate>
+    <description>Converts all Celcius units into Fahrenheit with no delay.</description>
   </item>
   <item>
-    <title>Some Disassembly Required (WIP)</title>
-    <link>https://mods.vintagestory.at/show/mod/destroyeverthing</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/destroyeverthing#3754</guid>
-    <pubDate>Wed, 09 Dec 2026 05:25:19 -0000</pubDate>
-    <description>Burn, break and disassemble leftover or uneeded items into useful materials.</description>
+    <title>Seraph QoL</title>
+    <link>https://mods.vintagestory.at/show/mod/seraphqol</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/seraphqol#13656</guid>
+    <pubDate>Wed, 09 Dec 2026 22:21:31 -0000</pubDate>
+    <description>inventory sorting, locks &amp; refill, alloy calculator, radial menus, health bars, item tracking,...</description>
   </item>
   <item>
-    <title>1.23 bone armor parts</title>
-    <link>https://mods.vintagestory.at/show/mod/wintifbonearmor</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/wintifbonearmor#14196</guid>
-    <pubDate>Wed, 09 Dec 2026 05:18:58 -0000</pubDate>
-    <description>Some early game bone armor parts for the new armor system, with low durability but decent protection</description>
+    <title>Specialized Classes</title>
+    <link>https://mods.vintagestory.at/show/mod/specializedclasses</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/specializedclasses#6998</guid>
+    <pubDate>Wed, 09 Dec 2026 22:11:19 -0000</pubDate>
+    <description>15 new classes that are the best in their fields by a large margin, with major but specific buffs</description>
   </item>
 </channel>
 </rss>
