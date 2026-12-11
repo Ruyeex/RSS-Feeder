@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Thu, 10 Dec 2026 23:49:12 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 14:08:40 +0000</lastBuildDate>
   <item>
-    <title>DEM Server Patch</title>
-    <link>https://mods.vintagestory.at/show/mod/13870</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13870#13870</guid>
-    <pubDate>Thu, 10 Dec 2026 23:30:00 -0000</pubDate>
-    <description>Server Tweaks for DEM Server</description>
+    <title>Serverfixes for Miraserver</title>
+    <link>https://mods.vintagestory.at/show/mod/12127</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12127#12127</guid>
+    <pubDate>Fri, 11 Dec 2026 12:51:19 -0000</pubDate>
+    <description>My personal server fixes for small issues and errors</description>
   </item>
   <item>
-    <title>Collectible Metadata Editor</title>
-    <link>https://mods.vintagestory.at/show/mod/collectiblemetadataeditor</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/collectiblemetadataeditor#12097</guid>
-    <pubDate>Thu, 10 Dec 2026 23:29:01 -0000</pubDate>
-    <description>Edit tags, stats and recipes of any item or block from an ingame admin menu</description>
-  </item>
-  <item>
-    <title>𝓦𝓻𝓲𝓽𝓽𝓮𝓷 𝓦𝓸𝓻𝓭 - parchment and book overhaul</title>
-    <link>https://mods.vintagestory.at/show/mod/writtenword</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/writtenword#12602</guid>
-    <pubDate>Thu, 10 Dec 2026 23:26:40 -0000</pubDate>
-    <description>Parchment and book overhaul. Parchments can be placed on walls, adds nickname-only signatures</description>
-  </item>
-  <item>
-    <title>Matrix Bridge</title>
-    <link>https://mods.vintagestory.at/show/mod/matrixbridge</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/matrixbridge#13877</guid>
-    <pubDate>Thu, 10 Dec 2026 22:58:08 -0000</pubDate>
-    <description>A Matrix chat bridge to bring discord-like chat bridging to Matrix instances.</description>
-  </item>
-  <item>
-    <title>fragTweaks</title>
-    <link>https://mods.vintagestory.at/show/mod/13269</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13269#13269</guid>
-    <pubDate>Thu, 10 Dec 2026 22:51:06 -0000</pubDate>
-    <description>various mod tweaks and overwrites utilized on Fragments RP</description>
+    <title>Hedgerow</title>
+    <link>https://mods.vintagestory.at/show/mod/14012</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14012#14012</guid>
+    <pubDate>Fri, 11 Dec 2026 12:45:24 -0000</pubDate>
+    <description>Twelve fruit bushes with character and real shrubs for every climate. Frost, thorns, healing.</description>
   </item>
   <item>
     <title>fStats</title>
     <link>https://mods.vintagestory.at/show/mod/fstats</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fstats#13230</guid>
-    <pubDate>Thu, 10 Dec 2026 22:49:11 -0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 12:25:25 -0000</pubDate>
     <description>A stat library for use with fClasses and fSkills.</description>
   </item>
   <item>
-    <title>Outlaws Mod</title>
-    <link>https://mods.vintagestory.at/show/mod/outlawmod122</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/outlawmod122#9374</guid>
-    <pubDate>Thu, 10 Dec 2026 22:44:41 -0000</pubDate>
-    <description>Outlaws Mod Patch for 1.22</description>
+    <title>Cascadian's Community</title>
+    <link>https://mods.vintagestory.at/show/mod/cascommunity</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cascommunity#14203</guid>
+    <pubDate>Fri, 11 Dec 2026 12:06:15 -0000</pubDate>
+    <description>What players see of each other, and a few ways to look after each other.</description>
   </item>
   <item>
-    <title>Hip Lantern</title>
-    <link>https://mods.vintagestory.at/show/mod/hiplantern</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/hiplantern#14274</guid>
-    <pubDate>Thu, 10 Dec 2026 22:19:12 -0000</pubDate>
-    <description>Hang a lantern on your belt: a lantern slot on the character screen, both hands stay free.</description>
+    <title>Cascadian's Admin Tools</title>
+    <link>https://mods.vintagestory.at/show/mod/casadmintools</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/casadmintools#14198</guid>
+    <pubDate>Fri, 11 Dec 2026 12:01:38 -0000</pubDate>
+    <description>Server tweaks, configuration setting, disasters, and more!</description>
   </item>
   <item>
-    <title>Chairman Client</title>
-    <link>https://mods.vintagestory.at/show/mod/13646</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13646#13646</guid>
-    <pubDate>Thu, 10 Dec 2026 22:09:55 -0000</pubDate>
-    <description>Server specific functionality for The Shattered Spire.</description>
+    <title>Cascadian's Compatibility Mod</title>
+    <link>https://mods.vintagestory.at/show/mod/cascomp</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cascomp#14204</guid>
+    <pubDate>Fri, 11 Dec 2026 11:59:55 -0000</pubDate>
+    <description>Small patches that make other authors' mods work together in The Settler's Guild.</description>
   </item>
   <item>
-    <title>Eat Wood</title>
-    <link>https://mods.vintagestory.at/show/mod/14265</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14265#14265</guid>
-    <pubDate>Thu, 10 Dec 2026 22:03:27 -0000</pubDate>
-    <description>Eat wood, for the malnourished out here.</description>
+    <title>Livestock Tweaks for Mira Server</title>
+    <link>https://mods.vintagestory.at/show/mod/13672</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13672#13672</guid>
+    <pubDate>Fri, 11 Dec 2026 11:46:29 -0000</pubDate>
+    <description>Just tweaking some livestock and aminals</description>
   </item>
   <item>
-    <title>Fragments Meals</title>
-    <link>https://mods.vintagestory.at/show/mod/fragmeals</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fragmeals#14273</guid>
-    <pubDate>Thu, 10 Dec 2026 21:55:09 -0000</pubDate>
-    <description>Regional meals from Vandria, the world of the RP server Fragments.</description>
+    <title>𝓦𝓻𝓲𝓽𝓽𝓮𝓷 𝓦𝓸𝓻𝓭 - parchment and book overhaul</title>
+    <link>https://mods.vintagestory.at/show/mod/writtenword</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/writtenword#12602</guid>
+    <pubDate>Fri, 11 Dec 2026 10:51:17 -0000</pubDate>
+    <description>Parchment and book overhaul. Parchments can be placed on walls, adds nickname-only signatures</description>
   </item>
   <item>
-    <title>Condensation</title>
-    <link>https://mods.vintagestory.at/show/mod/condensation</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/condensation#14111</guid>
-    <pubDate>Thu, 10 Dec 2026 21:33:30 -0000</pubDate>
-    <description>Rain, frost, puddles and ice on your windows. A client-side weather mod for glass.</description>
+    <title>Nations Royale Mod</title>
+    <link>https://mods.vintagestory.at/show/mod/nationsroyale</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nationsroyale#8846</guid>
+    <pubDate>Fri, 11 Dec 2026 10:43:40 -0000</pubDate>
+    <description>Land claims, offline raid protection, siege flags and siege weapons for Nations Royale server</description>
   </item>
   <item>
-    <title>Arrow Pocket</title>
-    <link>https://mods.vintagestory.at/show/mod/arrowpocket</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/arrowpocket#14271</guid>
-    <pubDate>Thu, 10 Dec 2026 20:55:18 -0000</pubDate>
-    <description>A pocket for your arrows on the inventory, and a wheel to pick which arrows your bow shoots.</description>
+    <title>Seraph Living Survival Simulation</title>
+    <link>https://mods.vintagestory.at/show/mod/slssmod</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/slssmod#13632</guid>
+    <pubDate>Fri, 11 Dec 2026 10:23:02 -0000</pubDate>
+    <description>A simple survival simulation mod</description>
   </item>
   <item>
-    <title>Suspension Bridges</title>
-    <link>https://mods.vintagestory.at/show/mod/suspensionbridges</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/suspensionbridges#14269</guid>
-    <pubDate>Thu, 10 Dec 2026 20:48:40 -0000</pubDate>
-    <description>Hanging board or stick rope bridges for the realism fans.</description>
+    <title>fSkills</title>
+    <link>https://mods.vintagestory.at/show/mod/fskills</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fskills#13229</guid>
+    <pubDate>Fri, 11 Dec 2026 09:51:03 -0000</pubDate>
+    <description>A skill and XP mod to support fClasses for Fragments RP.</description>
   </item>
   <item>
-    <title>IndustrialStory Compatibility Enginе</title>
-    <link>https://mods.vintagestory.at/show/mod/14179</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14179#14179</guid>
-    <pubDate>Thu, 10 Dec 2026 20:48:11 -0000</pubDate>
-    <description>Integrates Expanded Matter and its dependent mods with Advanced Geology and Industrial Story</description>
+    <title>Specialized Classes</title>
+    <link>https://mods.vintagestory.at/show/mod/specializedclasses</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/specializedclasses#6998</guid>
+    <pubDate>Fri, 11 Dec 2026 09:49:01 -0000</pubDate>
+    <description>15 new classes that are the best in their fields by a large margin, with major but specific buffs</description>
   </item>
   <item>
-    <title>InstrumentsSilenceFix</title>
-    <link>https://mods.vintagestory.at/show/mod/14270</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14270#14270</guid>
-    <pubDate>Thu, 10 Dec 2026 20:47:58 -0000</pubDate>
-    <description>Fixes VSInstrumentsRedux instruments going silent after a lag spike</description>
+    <title>Temporal Crop Preserver</title>
+    <link>https://mods.vintagestory.at/show/mod/croppreserver</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/croppreserver#14286</guid>
+    <pubDate>Fri, 11 Dec 2026 09:21:50 -0000</pubDate>
+    <description>Early-Mid Game QoL to allow offline players to protect crops while others advance time and seasons</description>
   </item>
   <item>
-    <title>Shards of Harmony: Bestiary</title>
-    <link>https://mods.vintagestory.at/show/mod/mlptb</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/mlptb#14116</guid>
-    <pubDate>Thu, 10 Dec 2026 20:37:01 -0000</pubDate>
-    <description>Core mod for my project Shards of Harmony with MLPg4 style items and creatures</description>
+    <title>Tailoring for All (Forked)</title>
+    <link>https://mods.vintagestory.at/show/mod/tailoringforallforked</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/tailoringforallforked#13260</guid>
+    <pubDate>Fri, 11 Dec 2026 08:02:25 -0000</pubDate>
+    <description>Now any player can craft any item that requires the tailoring skill, though at a higher cost.</description>
   </item>
   <item>
-    <title>The Witching Way</title>
-    <link>https://mods.vintagestory.at/show/mod/thewitchingway</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/thewitchingway#12917</guid>
-    <pubDate>Thu, 10 Dec 2026 20:36:11 -0000</pubDate>
-    <description>Bringing magical practice into Vintage Story through meaningful mechanics and subtle progression.</description>
+    <title>Vintage Story Chinese Language Pack</title>
+    <link>https://mods.vintagestory.at/show/mod/vscnlangpack</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vscnlangpack#9660</guid>
+    <pubDate>Fri, 11 Dec 2026 07:42:09 -0000</pubDate>
+    <description>Vintage Story Chinese Language Pack（复古物语中文社区汉化包）</description>
   </item>
   <item>
-    <title>Better Greenhouses</title>
-    <link>https://mods.vintagestory.at/show/mod/bettergreenhouses</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/bettergreenhouses#14268</guid>
-    <pubDate>Thu, 10 Dec 2026 20:33:42 -0000</pubDate>
-    <description>Greenhouses ease off in summer heat and keep crops growing and bees working all winter.</description>
+    <title>BetterUIX</title>
+    <link>https://mods.vintagestory.at/show/mod/betteruix</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/betteruix#14247</guid>
+    <pubDate>Fri, 11 Dec 2026 07:19:56 -0000</pubDate>
+    <description>This is a holistic UI Refresh mod and is designed to be a functional showcase.</description>
   </item>
   <item>
-    <title>Mod Settings Hub</title>
-    <link>https://mods.vintagestory.at/show/mod/modsettingshub</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/modsettingshub#14161</guid>
-    <pubDate>Thu, 10 Dec 2026 20:22:14 -0000</pubDate>
-    <description>One settings menu for your mods on the Delete key, plus an FPS counter, info HUD and light overlay.</description>
+    <title>BetterMods</title>
+    <link>https://mods.vintagestory.at/show/mod/bettermods</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/bettermods#13756</guid>
+    <pubDate>Fri, 11 Dec 2026 07:19:34 -0000</pubDate>
+    <description>Mod profiles, any mod version, an in-game mod DB browser, updates and saved world playstyles</description>
   </item>
   <item>
-    <title>After Dusk</title>
-    <link>https://mods.vintagestory.at/show/mod/12925</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12925#12925</guid>
-    <pubDate>Thu, 10 Dec 2026 20:21:50 -0000</pubDate>
-    <description>Adds randomized hauntings during the night.</description>
+    <title>Occasional Extra Wetland Drops</title>
+    <link>https://mods.vintagestory.at/show/mod/14283</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14283#14283</guid>
+    <pubDate>Fri, 11 Dec 2026 06:50:38 -0000</pubDate>
+    <description>Harvesting wetland plant tops has a 25% chance of dropping two plant tops.</description>
   </item>
   <item>
-    <title>Sailor Locust</title>
-    <link>https://mods.vintagestory.at/show/mod/sailorlocust</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/sailorlocust#13599</guid>
-    <pubDate>Thu, 10 Dec 2026 20:17:41 -0000</pubDate>
-    <description>A tamed locust takes the helm of a boat and sails it between named docks, past buoys you place.</description>
+    <title>Food Preferences</title>
+    <link>https://mods.vintagestory.at/show/mod/8038</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/8038#8038</guid>
+    <pubDate>Fri, 11 Dec 2026 06:14:20 -0000</pubDate>
+    <description>Adds a preference for foods that is personalized per world and per player</description>
   </item>
   <item>
-    <title>Bigger Water Wheels</title>
-    <link>https://mods.vintagestory.at/show/mod/biggerwaterwheels</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/biggerwaterwheels#14266</guid>
-    <pubDate>Thu, 10 Dec 2026 20:16:13 -0000</pubDate>
-    <description>Adds 5×5 and 7×7 water wheels next to the small one. Bigger wheels cost more and give more power.</description>
+    <title>Fabricate!</title>
+    <link>https://mods.vintagestory.at/show/mod/fabricate</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fabricate#14282</guid>
+    <pubDate>Fri, 11 Dec 2026 05:27:37 -0000</pubDate>
+    <description>Automation with realistic progression at your fingertips!</description>
   </item>
   <item>
-    <title>Gunworks</title>
-    <link>https://mods.vintagestory.at/show/mod/13927</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13927#13927</guid>
-    <pubDate>Thu, 10 Dec 2026 20:06:07 -0000</pubDate>
-    <description>Adds restorable WW1 and Interwar period firearms and ammunition crafting</description>
+    <title>Plants To Grass</title>
+    <link>https://mods.vintagestory.at/show/mod/1529</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/1529#1529</guid>
+    <pubDate>Fri, 11 Dec 2026 05:25:57 -0000</pubDate>
+    <description>Craft dry grass from plants and ferns using a knife.</description>
   </item>
   <item>
-    <title>Bunny's No Sleep</title>
-    <link>https://mods.vintagestory.at/show/mod/5738</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/5738#5738</guid>
-    <pubDate>Thu, 10 Dec 2026 19:58:19 -0000</pubDate>
-    <description>Simple patch to disable sleeping in beds</description>
+    <title>Variations on a Meal - Revaried</title>
+    <link>https://mods.vintagestory.at/show/mod/mealrevariation</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/mealrevariation#8569</guid>
+    <pubDate>Fri, 11 Dec 2026 05:09:39 -0000</pubDate>
+    <description>Adds more ingredient options to cooking for vanilla meals and pies. Forked for 1.22.</description>
   </item>
   <item>
-    <title>Aegis</title>
-    <link>https://mods.vintagestory.at/show/mod/aegis</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/aegis#12213</guid>
-    <pubDate>Thu, 10 Dec 2026 19:49:22 -0000</pubDate>
-    <description>The client mod for Aegis Networks servers</description>
+    <title>Crown &amp; Coalition Chapter 2</title>
+    <link>https://mods.vintagestory.at/show/mod/11428</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/11428#11428</guid>
+    <pubDate>Fri, 11 Dec 2026 05:07:53 -0000</pubDate>
+    <description>Chapter 2 additions for C&amp;C.</description>
   </item>
   <item>
-    <title>Cairn Auction Analytics</title>
-    <link>https://mods.vintagestory.at/show/mod/auctioncairn</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/auctioncairn#14264</guid>
-    <pubDate>Thu, 10 Dec 2026 19:49:15 -0000</pubDate>
-    <description>Auction House analytics: fair price, sell likelihood and price trends from real auction history.</description>
+    <title>VSFAdditions</title>
+    <link>https://mods.vintagestory.at/show/mod/14133</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14133#14133</guid>
+    <pubDate>Fri, 11 Dec 2026 05:02:14 -0000</pubDate>
+    <description>Additions for the VSF server</description>
   </item>
   <item>
-    <title>Aegis Voice</title>
-    <link>https://mods.vintagestory.at/show/mod/voice</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/voice#13247</guid>
-    <pubDate>Thu, 10 Dec 2026 19:48:56 -0000</pubDate>
-    <description>In-game proximity voice for Vintage Story, powered by the Discord Social SDK.</description>
+    <title>VSFCivics</title>
+    <link>https://mods.vintagestory.at/show/mod/14134</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14134#14134</guid>
+    <pubDate>Fri, 11 Dec 2026 05:02:00 -0000</pubDate>
+    <description>Civics mod for the VSF Server</description>
   </item>
   <item>
-    <title>Claim Navigator</title>
-    <link>https://mods.vintagestory.at/show/mod/4661</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/4661#4661</guid>
-    <pubDate>Thu, 10 Dec 2026 19:43:42 -0000</pubDate>
-    <description>Convenient interface for land claims: create, expand, rename and share access without commands.</description>
+    <title>Ground Works</title>
+    <link>https://mods.vintagestory.at/show/mod/vscngroundworks</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vscngroundworks#12787</guid>
+    <pubDate>Fri, 11 Dec 2026 04:30:56 -0000</pubDate>
+    <description>Soil compaction, loosening, path shaping, stone polishing, and wooden path building.</description>
   </item>
   <item>
-    <title>Crops Don't Look Dead</title>
-    <link>https://mods.vintagestory.at/show/mod/cropsdontlookdead</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cropsdontlookdead#14263</guid>
-    <pubDate>Thu, 10 Dec 2026 19:34:57 -0000</pubDate>
-    <description>Dead crops keep the look of the living crop they were. They still die, only the look changes.</description>
+    <title>VS Director Fork</title>
+    <link>https://mods.vintagestory.at/show/mod/vsdirectorfork</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vsdirectorfork#13655</guid>
+    <pubDate>Fri, 11 Dec 2026 04:07:39 -0000</pubDate>
+    <description>Fork of VS Director: OBS recording, voice chat replay capture, 137 camera presets &amp; more</description>
+  </item>
+  <item>
+    <title>GetAGrip </title>
+    <link>https://mods.vintagestory.at/show/mod/11724</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/11724#11724</guid>
+    <pubDate>Fri, 11 Dec 2026 03:24:01 -0000</pubDate>
+    <description>A new take on the tool crafting system.</description>
+  </item>
+  <item>
+    <title>Bunny's Calendar</title>
+    <link>https://mods.vintagestory.at/show/mod/calendar</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/calendar#778</guid>
+    <pubDate>Fri, 11 Dec 2026 03:00:23 -0000</pubDate>
+    <description>Simple calendar</description>
+  </item>
+  <item>
+    <title>Steamwright</title>
+    <link>https://mods.vintagestory.at/show/mod/13585</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13585#13585</guid>
+    <pubDate>Fri, 11 Dec 2026 02:44:41 -0000</pubDate>
+    <description>The Steam Age Has Begun</description>
   </item>
 </channel>
 </rss>
