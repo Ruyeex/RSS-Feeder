@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Thu, 17 Dec 2026 14:05:43 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 19:35:03 +0000</lastBuildDate>
+  <item>
+    <title>Serverfixes for Miraserver</title>
+    <link>https://mods.vintagestory.at/show/mod/12127</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12127#12127</guid>
+    <pubDate>Thu, 17 Dec 2026 19:22:03 -0000</pubDate>
+    <description>My personal server fixes for small issues and errors</description>
+  </item>
+  <item>
+    <title>Dog's 7th Class(es)</title>
+    <link>https://mods.vintagestory.at/show/mod/dogsclassesseventh</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/dogsclassesseventh#14535</guid>
+    <pubDate>Thu, 17 Dec 2026 19:11:01 -0000</pubDate>
+    <description>My take on what the proposed 7th class(es) would be. Adds two new classes, more on the way!</description>
+  </item>
+  <item>
+    <title>Ships</title>
+    <link>https://mods.vintagestory.at/show/mod/ships</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ships#12979</guid>
+    <pubDate>Thu, 17 Dec 2026 19:08:48 -0000</pubDate>
+    <description>Sail, explore and make a home aboard an ocean-going ship.</description>
+  </item>
+  <item>
+    <title>CZ5-Civ server patches</title>
+    <link>https://mods.vintagestory.at/show/mod/cz5</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cz5#14108</guid>
+    <pubDate>Thu, 17 Dec 2026 19:02:46 -0000</pubDate>
+    <description>Patches and translations for server Tábor - CZ5 server</description>
+  </item>
+  <item>
+    <title>Temporal Technology</title>
+    <link>https://mods.vintagestory.at/show/mod/temporaltechnology</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/temporaltechnology#2968</guid>
+    <pubDate>Thu, 17 Dec 2026 19:02:29 -0000</pubDate>
+    <description>adds endgame temporal technology to the game such as a sword, bow and arrows, combat armor, etc.</description>
+  </item>
+  <item>
+    <title>Eventide Claims</title>
+    <link>https://mods.vintagestory.at/show/mod/frontierclaimsmap</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/frontierclaimsmap#10850</guid>
+    <pubDate>Thu, 17 Dec 2026 18:58:46 -0000</pubDate>
+    <description>Claim maps, settlements, and access permissions for the Eventide server.</description>
+  </item>
+  <item>
+    <title>xSkills Fork (Evenfall)</title>
+    <link>https://mods.vintagestory.at/show/mod/14222</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14222#14222</guid>
+    <pubDate>Thu, 17 Dec 2026 18:53:42 -0000</pubDate>
+    <description>xSkills Fork for the Evenfall server</description>
+  </item>
+  <item>
+    <title>xLib Fork (Evenfall)</title>
+    <link>https://mods.vintagestory.at/show/mod/14220</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14220#14220</guid>
+    <pubDate>Thu, 17 Dec 2026 18:53:23 -0000</pubDate>
+    <description>Custom fork of xLib for the Evenfall server</description>
+  </item>
+  <item>
+    <title>Evenfall Server Patches</title>
+    <link>https://mods.vintagestory.at/show/mod/12676</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12676#12676</guid>
+    <pubDate>Thu, 17 Dec 2026 18:53:06 -0000</pubDate>
+    <description>Compatibility and customization pack for the Evenfall server</description>
+  </item>
+  <item>
+    <title>Dogs Basegame Class Overhaul</title>
+    <link>https://mods.vintagestory.at/show/mod/dogsclassesbasegame</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/dogsclassesbasegame#12482</guid>
+    <pubDate>Thu, 17 Dec 2026 18:44:47 -0000</pubDate>
+    <description>A class overhaul for the 6 vanilla classes, evening them out in power from early to lategame.</description>
+  </item>
+  <item>
+    <title>FruitTreeNutrients</title>
+    <link>https://mods.vintagestory.at/show/mod/14451</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14451#14451</guid>
+    <pubDate>Thu, 17 Dec 2026 18:42:14 -0000</pubDate>
+    <description>Adds nutrient needs and yield behaviour to Fruittrees.</description>
+  </item>
+  <item>
+    <title>Mushroom Farming</title>
+    <link>https://mods.vintagestory.at/show/mod/14534</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14534#14534</guid>
+    <pubDate>Thu, 17 Dec 2026 18:37:07 -0000</pubDate>
+    <description>Farm Mushrooms using Spores and Fertilizer</description>
+  </item>
+  <item>
+    <title>Camera Add-ons</title>
+    <link>https://mods.vintagestory.at/show/mod/cameraaddons</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cameraaddons#14454</guid>
+    <pubDate>Thu, 17 Dec 2026 18:30:25 -0000</pubDate>
+    <description>Zoom, third person views, a drone camera and a main menu picture in one mod.</description>
+  </item>
+  <item>
+    <title>fSkills</title>
+    <link>https://mods.vintagestory.at/show/mod/fskills</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fskills#13229</guid>
+    <pubDate>Thu, 17 Dec 2026 18:24:08 -0000</pubDate>
+    <description>A skill and XP mod to support fClasses for Fragments RP.</description>
+  </item>
+  <item>
+    <title>fStats</title>
+    <link>https://mods.vintagestory.at/show/mod/fstats</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fstats#13230</guid>
+    <pubDate>Thu, 17 Dec 2026 18:23:56 -0000</pubDate>
+    <description>A stat library for use with fClasses and fSkills.</description>
+  </item>
+  <item>
+    <title>Mira's Food Tastes</title>
+    <link>https://mods.vintagestory.at/show/mod/13640</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13640#13640</guid>
+    <pubDate>Thu, 17 Dec 2026 17:45:28 -0000</pubDate>
+    <description>A test version of a food mod</description>
+  </item>
+  <item>
+    <title>Dream Test for Mira's server</title>
+    <link>https://mods.vintagestory.at/show/mod/14087</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14087#14087</guid>
+    <pubDate>Thu, 17 Dec 2026 17:44:21 -0000</pubDate>
+    <description>Dream Test for Mira's server</description>
+  </item>
+  <item>
+    <title>VS Director Fork</title>
+    <link>https://mods.vintagestory.at/show/mod/vsdirectorfork</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vsdirectorfork#13655</guid>
+    <pubDate>Thu, 17 Dec 2026 17:34:58 -0000</pubDate>
+    <description>Fork of VS Director: OBS recording, voice chat replay capture, 137 camera presets &amp; more</description>
+  </item>
+  <item>
+    <title>Armada</title>
+    <link>https://mods.vintagestory.at/show/mod/armada</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/armada#13869</guid>
+    <pubDate>Thu, 17 Dec 2026 17:33:18 -0000</pubDate>
+    <description>Walkable sailing ships: build a caravel on a slipway, launch her, moor at a pier and sail. Any wood.</description>
+  </item>
+  <item>
+    <title>Vintage Planes: Falx Samara</title>
+    <link>https://mods.vintagestory.at/show/mod/13387</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13387#13387</guid>
+    <pubDate>Thu, 17 Dec 2026 17:14:39 -0000</pubDate>
+    <description>a rotorcraft of the tower clockmakers, named after the spinning maple seed</description>
+  </item>
+  <item>
+    <title>Vintage Planes</title>
+    <link>https://mods.vintagestory.at/show/mod/13377</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13377#13377</guid>
+    <pubDate>Thu, 17 Dec 2026 17:13:58 -0000</pubDate>
+    <description>Realistic planes for your worlds</description>
+  </item>
+  <item>
+    <title>otherbarrelrecipes2</title>
+    <link>https://mods.vintagestory.at/show/mod/12175</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12175#12175</guid>
+    <pubDate>Thu, 17 Dec 2026 17:05:46 -0000</pubDate>
+    <description>Barrel Recipes for our server.</description>
+  </item>
+  <item>
+    <title>Arcane Story</title>
+    <link>https://mods.vintagestory.at/show/mod/arcanestory</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/arcanestory#14531</guid>
+    <pubDate>Thu, 17 Dec 2026 17:03:24 -0000</pubDate>
+    <description>Modular magic, elemental mage NPCs, arcane gear &amp; optional mirror Rust World dimension.</description>
+  </item>
+  <item>
+    <title>Thief footstep sounds</title>
+    <link>https://mods.vintagestory.at/show/mod/thieffootsteps</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/thieffootsteps#14532</guid>
+    <pubDate>Thu, 17 Dec 2026 16:50:45 -0000</pubDate>
+    <description>Replaces footstep sounds with sounds from Thief: The Dark Project Remastered &amp; The Metal Age</description>
+  </item>
+  <item>
+    <title>RnR Falx Clockwork Railway</title>
+    <link>https://mods.vintagestory.at/show/mod/14078</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14078#14078</guid>
+    <pubDate>Thu, 17 Dec 2026 16:46:46 -0000</pubDate>
+    <description>The clockmakers' railway: the Hourwalker, a clockwork engine that ticks instead of puffing.</description>
+  </item>
+  <item>
+    <title>Seraph Civilization Patches</title>
+    <link>https://mods.vintagestory.at/show/mod/scpmod</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/scpmod#13634</guid>
+    <pubDate>Thu, 17 Dec 2026 16:40:42 -0000</pubDate>
+    <description>A compatibility fixes mod</description>
+  </item>
+  <item>
+    <title>BetterEr Prospecting</title>
+    <link>https://mods.vintagestory.at/show/mod/bettererprospecting</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/bettererprospecting#4916</guid>
+    <pubDate>Thu, 17 Dec 2026 16:33:51 -0000</pubDate>
+    <description>Altered prospecting experience with focus on reducing randomness</description>
+  </item>
+  <item>
+    <title>EverythingOptimisation</title>
+    <link>https://mods.vintagestory.at/show/mod/everythingoptimisation</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/everythingoptimisation#14529</guid>
+    <pubDate>Thu, 17 Dec 2026 15:40:44 -0000</pubDate>
+    <description>Optimises a few components in the game around what I find when playing vanilla and modded servers.</description>
+  </item>
+  <item>
+    <title>VSA - Performance</title>
+    <link>https://mods.vintagestory.at/show/mod/14453</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14453#14453</guid>
+    <pubDate>Thu, 17 Dec 2026 15:01:01 -0000</pubDate>
+    <description>Makes world loading faster and lowers memory use on server and client</description>
+  </item>
   <item>
     <title>Greenleaf Compatibility Fixes</title>
     <link>https://mods.vintagestory.at/show/mod/11462</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/11462#11462</guid>
     <pubDate>Thu, 17 Dec 2026 13:48:22 -0000</pubDate>
     <description>GreenleafCompat is a compatibility patch collection for the Greenleaf Vintage Story mod stack.</description>
-  </item>
-  <item>
-    <title>Serverfixes for Miraserver</title>
-    <link>https://mods.vintagestory.at/show/mod/12127</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12127#12127</guid>
-    <pubDate>Thu, 17 Dec 2026 13:25:22 -0000</pubDate>
-    <description>My personal server fixes for small issues and errors</description>
-  </item>
-  <item>
-    <title>Mira Wood Compat</title>
-    <link>https://mods.vintagestory.at/show/mod/13704</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13704#13704</guid>
-    <pubDate>Thu, 17 Dec 2026 13:25:08 -0000</pubDate>
-    <description>Mira Wood Compat</description>
-  </item>
-  <item>
-    <title>Handwork</title>
-    <link>https://mods.vintagestory.at/show/mod/handwork</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/handwork#14522</guid>
-    <pubDate>Thu, 17 Dec 2026 12:55:44 -0000</pubDate>
-    <description>Tune knapping, clay forming, smithing, panning and chiseling speeds. Includes hold-to-auto.</description>
-  </item>
-  <item>
-    <title>EverythingOptimisation</title>
-    <link>https://mods.vintagestory.at/show/mod/everythingoptimisation</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/everythingoptimisation#14529</guid>
-    <pubDate>Thu, 17 Dec 2026 12:52:26 -0000</pubDate>
-    <description>Optimises a few components in the game around what I find when playing vanilla and modded servers.</description>
-  </item>
-  <item>
-    <title>small patches</title>
-    <link>https://mods.vintagestory.at/show/mod/14092</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14092#14092</guid>
-    <pubDate>Thu, 17 Dec 2026 12:46:15 -0000</pubDate>
-    <description>just patches i find useful or comfortable.</description>
-  </item>
-  <item>
-    <title>RideableMountsFix</title>
-    <link>https://mods.vintagestory.at/show/mod/rideablemountsfix</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/rideablemountsfix#14530</guid>
-    <pubDate>Thu, 17 Dec 2026 12:41:32 -0000</pubDate>
-    <description>Stratum servers: ridden animals no longer glide or play two animations at once. Server only.</description>
-  </item>
-  <item>
-    <title>Dark Vision</title>
-    <link>https://mods.vintagestory.at/show/mod/darkvision</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/darkvision#6564</guid>
-    <pubDate>Thu, 17 Dec 2026 12:26:01 -0000</pubDate>
-    <description>Makes players' eyes dynamically adapt to darkness</description>
-  </item>
-  <item>
-    <title>Vintage Story Lapse</title>
-    <link>https://mods.vintagestory.at/show/mod/vintagestorylapse</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintagestorylapse#14502</guid>
-    <pubDate>Thu, 17 Dec 2026 12:25:14 -0000</pubDate>
-    <description>Place a camera once, then snap the same shot from anywhere to build a time-lapse of your base.</description>
-  </item>
-  <item>
-    <title>Oxidation</title>
-    <link>https://mods.vintagestory.at/show/mod/14143</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14143#14143</guid>
-    <pubDate>Thu, 17 Dec 2026 12:17:20 -0000</pubDate>
-    <description>Complete server rewrite with perofrmance boost, new SoTA terrain generation and much more!</description>
-  </item>
-  <item>
-    <title>Earth Marshlands for Miraserver</title>
-    <link>https://mods.vintagestory.at/show/mod/13671</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13671#13671</guid>
-    <pubDate>Thu, 17 Dec 2026 12:11:09 -0000</pubDate>
-    <description>A little mod to make things, hmmmmm, wetter</description>
-  </item>
-  <item>
-    <title>Seraph Civilization Patches</title>
-    <link>https://mods.vintagestory.at/show/mod/scpmod</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/scpmod#13634</guid>
-    <pubDate>Thu, 17 Dec 2026 11:51:27 -0000</pubDate>
-    <description>A compatibility fixes mod</description>
-  </item>
-  <item>
-    <title>fStats</title>
-    <link>https://mods.vintagestory.at/show/mod/fstats</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fstats#13230</guid>
-    <pubDate>Thu, 17 Dec 2026 11:13:12 -0000</pubDate>
-    <description>A stat library for use with fClasses and fSkills.</description>
-  </item>
-  <item>
-    <title>Livestock Tweaks for Mira Server</title>
-    <link>https://mods.vintagestory.at/show/mod/13672</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13672#13672</guid>
-    <pubDate>Thu, 17 Dec 2026 10:48:27 -0000</pubDate>
-    <description>Just tweaking some livestock and aminals</description>
-  </item>
-  <item>
-    <title>I Want Smooth Temperature</title>
-    <link>https://mods.vintagestory.at/show/mod/iwantsmoothtemp</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/iwantsmoothtemp#6751</guid>
-    <pubDate>Thu, 17 Dec 2026 10:48:07 -0000</pubDate>
-    <description>Smooths horizontal and vertical temperature transitions for more realistic climate gradients. Uses b</description>
-  </item>
-  <item>
-    <title>Eventide Claims</title>
-    <link>https://mods.vintagestory.at/show/mod/frontierclaimsmap</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/frontierclaimsmap#10850</guid>
-    <pubDate>Thu, 17 Dec 2026 10:34:59 -0000</pubDate>
-    <description>Claim maps, settlements, and access permissions for the Eventide server.</description>
-  </item>
-  <item>
-    <title>NZVS Core</title>
-    <link>https://mods.vintagestory.at/show/mod/nzvscore</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nzvscore#14499</guid>
-    <pubDate>Thu, 17 Dec 2026 10:20:14 -0000</pubDate>
-    <description>[AI used] Custom server tweaks for the NZVS server.</description>
-  </item>
-  <item>
-    <title>Little Variety.</title>
-    <link>https://mods.vintagestory.at/show/mod/littlevariety</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/littlevariety#14372</guid>
-    <pubDate>Thu, 17 Dec 2026 10:18:09 -0000</pubDate>
-    <description>Adds new handmade 3D variants to vanilla world props and some clutter. Vanilla-friendly, Clientside.</description>
-  </item>
-  <item>
-    <title>Handy - Guides for the uninitiated</title>
-    <link>https://mods.vintagestory.at/show/mod/handy</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/handy#14526</guid>
-    <pubDate>Thu, 17 Dec 2026 10:07:21 -0000</pubDate>
-    <description>I was tired of always being the one answering and referring people to youtube tutorials</description>
-  </item>
-  <item>
-    <title>zM ClayWorks</title>
-    <link>https://mods.vintagestory.at/show/mod/zmclayworks</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/zmclayworks#13985</guid>
-    <pubDate>Thu, 17 Dec 2026 10:06:31 -0000</pubDate>
-    <description>Wet clay items with drying stage, 3 tiers of refractory mixes, and clay molding with wooden molds.</description>
-  </item>
-  <item>
-    <title>Cooking Recipe Locker</title>
-    <link>https://mods.vintagestory.at/show/mod/12428</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12428#12428</guid>
-    <pubDate>Thu, 17 Dec 2026 10:02:55 -0000</pubDate>
-    <description>Lets you lock cooking, mixing, simmering and kneading recipes behind traits</description>
-  </item>
-  <item>
-    <title>Vintage VRM/MMD</title>
-    <link>https://mods.vintagestory.at/show/mod/vsvrm</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vsvrm#14443</guid>
-    <pubDate>Thu, 17 Dec 2026 09:28:49 -0000</pubDate>
-    <description>VRM/MMD avatars for ya to play with, with amazing PHYSICS. Works in MP &amp; has user/server configs.</description>
-  </item>
-  <item>
-    <title>Recipe Tree: Progression Map</title>
-    <link>https://mods.vintagestory.at/show/mod/recipetree</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/recipetree#14391</guid>
-    <pubDate>Thu, 17 Dec 2026 09:14:16 -0000</pubDate>
-    <description>Progression map from Stone to Steel, auto-tracked progress, and one-click crafting grid filling.</description>
-  </item>
-  <item>
-    <title>VSVRM Statues and Figurines</title>
-    <link>https://mods.vintagestory.at/show/mod/vsvrmfigures</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vsvrmfigures#14445</guid>
-    <pubDate>Thu, 17 Dec 2026 09:11:43 -0000</pubDate>
-    <description>Big and small statues and figurines using your avatars and such. Find em in ruins or make em.</description>
-  </item>
-  <item>
-    <title>BetterUIX</title>
-    <link>https://mods.vintagestory.at/show/mod/betteruix</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/betteruix#14247</guid>
-    <pubDate>Thu, 17 Dec 2026 08:44:40 -0000</pubDate>
-    <description>This is a holistic UI Refresh mod and is designed to be a functional showcase.</description>
-  </item>
-  <item>
-    <title>Expedition Works</title>
-    <link>https://mods.vintagestory.at/show/mod/14123</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14123#14123</guid>
-    <pubDate>Thu, 17 Dec 2026 07:15:05 -0000</pubDate>
-    <description>Practical equipment for exploration, camping, and expeditions.</description>
-  </item>
-  <item>
-    <title>Better Map</title>
-    <link>https://mods.vintagestory.at/show/mod/bettermap</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/bettermap#14312</guid>
-    <pubDate>Thu, 17 Dec 2026 07:08:40 -0000</pubDate>
-    <description>A fast world map with ore readings, overlays, search, drawing, picture pins, boat pins and sharing.</description>
-  </item>
-  <item>
-    <title>Log Splitter</title>
-    <link>https://mods.vintagestory.at/show/mod/logsplitter</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/logsplitter#2793</guid>
-    <pubDate>Thu, 17 Dec 2026 06:50:54 -0000</pubDate>
-    <description>Split your text channels into markdown files!</description>
-  </item>
-  <item>
-    <title>VS Director: Replay, Camera＆Animation</title>
-    <link>https://mods.vintagestory.at/show/mod/vsdirector</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vsdirector#13153</guid>
-    <pubDate>Thu, 17 Dec 2026 06:43:43 -0000</pubDate>
-    <description>Replay recording and animation creation tools</description>
-  </item>
-  <item>
-    <title>Biodiversity: Trees</title>
-    <link>https://mods.vintagestory.at/show/mod/bdtree</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/bdtree#7228</guid>
-    <pubDate>Thu, 17 Dec 2026 06:18:04 -0000</pubDate>
-    <description>Adds several new tree and wood types to build with ingame. Part of the Biodiversity Suite</description>
   </item>
 </channel>
 </rss>
