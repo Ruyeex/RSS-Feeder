@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Mon, 21 Dec 2026 21:30:46 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 03:06:15 +0000</lastBuildDate>
   <item>
-    <title>Livestock Tweaks for Mira Server</title>
-    <link>https://mods.vintagestory.at/show/mod/13672</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13672#13672</guid>
-    <pubDate>Mon, 21 Dec 2026 21:30:36 -0000</pubDate>
-    <description>Just tweaking some livestock and aminals</description>
+    <title>NocktherinArmory</title>
+    <link>https://mods.vintagestory.at/show/mod/14676</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14676#14676</guid>
+    <pubDate>Tue, 22 Dec 2026 03:02:27 -0000</pubDate>
+    <description>addon for servers using vanilla armory that want a rare drop chance tier5+</description>
   </item>
   <item>
-    <title>Serverfixes for Miraserver</title>
-    <link>https://mods.vintagestory.at/show/mod/12127</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12127#12127</guid>
-    <pubDate>Mon, 21 Dec 2026 21:30:16 -0000</pubDate>
-    <description>My personal server fixes for small issues and errors</description>
+    <title>Leaf Fall</title>
+    <link>https://mods.vintagestory.at/show/mod/leaffall</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/leaffall#14419</guid>
+    <pubDate>Tue, 22 Dec 2026 03:00:18 -0000</pubDate>
+    <description>Leaves drift down from trees, take their tree's colour and pile up on the ground.</description>
   </item>
   <item>
-    <title>Mira's Pain Management Test</title>
-    <link>https://mods.vintagestory.at/show/mod/14683</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14683#14683</guid>
-    <pubDate>Mon, 21 Dec 2026 21:29:53 -0000</pubDate>
-    <description>Mira's Pain Management Test</description>
-  </item>
-  <item>
-    <title>Mira's Bakery test</title>
-    <link>https://mods.vintagestory.at/show/mod/14679</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14679#14679</guid>
-    <pubDate>Mon, 21 Dec 2026 21:29:17 -0000</pubDate>
-    <description>Mira's Bakery test</description>
-  </item>
-  <item>
-    <title>Mira Companion test</title>
-    <link>https://mods.vintagestory.at/show/mod/14707</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14707#14707</guid>
-    <pubDate>Mon, 21 Dec 2026 21:28:50 -0000</pubDate>
-    <description>Mira Companion test</description>
-  </item>
-  <item>
-    <title>Map Sync</title>
-    <link>https://mods.vintagestory.at/show/mod/mapsync</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/mapsync#14559</guid>
-    <pubDate>Mon, 21 Dec 2026 21:24:27 -0000</pubDate>
-    <description>Syncs the world map between multiple players on a server</description>
-  </item>
-  <item>
-    <title>quick cartographer </title>
-    <link>https://mods.vintagestory.at/show/mod/12515</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12515#12515</guid>
-    <pubDate>Mon, 21 Dec 2026 21:22:36 -0000</pubDate>
-    <description>Quick Cartographer is an add-on for Frontier's Map in Vintage Story</description>
-  </item>
-  <item>
-    <title>Feral Kinship: Companions</title>
-    <link>https://mods.vintagestory.at/show/mod/animalkinshipc</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/animalkinshipc#10925</guid>
-    <pubDate>Mon, 21 Dec 2026 21:20:01 -0000</pubDate>
-    <description>Gives tamed animals personalities, backpacks, duties, talents, breeding, and expeditions.</description>
-  </item>
-  <item>
-    <title>fStats</title>
-    <link>https://mods.vintagestory.at/show/mod/fstats</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fstats#13230</guid>
-    <pubDate>Mon, 21 Dec 2026 21:13:27 -0000</pubDate>
-    <description>A stat library for use with fClasses and fSkills.</description>
-  </item>
-  <item>
-    <title>Vintage Essentials</title>
-    <link>https://mods.vintagestory.at/show/mod/vintageessentials</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintageessentials#14705</guid>
-    <pubDate>Mon, 21 Dec 2026 20:58:13 -0000</pubDate>
-    <description>Modpack: recipe browser, vein mining, mod settings, skinning animation, combat wounds, guide.</description>
+    <title>Mac Essentials</title>
+    <link>https://mods.vintagestory.at/show/mod/macessentials</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/macessentials#14120</guid>
+    <pubDate>Tue, 22 Dec 2026 02:49:26 -0000</pubDate>
+    <description>Mac display and performance fixes: fullscreen, notch, Retina, upscaling and a Metal renderer.</description>
   </item>
   <item>
     <title>Vintage Guide</title>
     <link>https://mods.vintagestory.at/show/mod/vintageguide</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintageguide#14704</guid>
-    <pubDate>Mon, 21 Dec 2026 20:57:30 -0000</pubDate>
+    <pubDate>Tue, 22 Dec 2026 02:48:11 -0000</pubDate>
     <description>A map of goals for new players. Press J. Goals check off as you play, no locks, no rewards.</description>
   </item>
   <item>
-    <title>Optimum - High-performance client software.</title>
-    <link>https://mods.vintagestory.at/show/mod/optimum</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/optimum#9833</guid>
-    <pubDate>Mon, 21 Dec 2026 20:57:03 -0000</pubDate>
-    <description>A patched client runtime for smoother Vintage Story frames.</description>
+    <title>Vintage Essentials</title>
+    <link>https://mods.vintagestory.at/show/mod/vintageessentials</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintageessentials#14705</guid>
+    <pubDate>Tue, 22 Dec 2026 02:46:40 -0000</pubDate>
+    <description>Modpack: recipe browser, vein mining, mod settings, skinning animation, combat wounds, guide.</description>
   </item>
   <item>
-    <title>Combat Vintage</title>
-    <link>https://mods.vintagestory.at/show/mod/combatvintage</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/combatvintage#14703</guid>
-    <pubDate>Mon, 21 Dec 2026 20:56:43 -0000</pubDate>
-    <description>Creatures bleed where you hit them, tire, limp and slow down, depending on weapon and body part.</description>
+    <title>Everwild Terrain</title>
+    <link>https://mods.vintagestory.at/show/mod/everwildterrain</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/everwildterrain#14712</guid>
+    <pubDate>Tue, 22 Dec 2026 02:42:15 -0000</pubDate>
+    <description>Open Valleys Rolling Hills and Mountain Ranges on 384 World height | First public alpha Test</description>
+  </item>
+  <item>
+    <title>VS Chinese Language Pack Updater</title>
+    <link>https://mods.vintagestory.at/show/mod/vscnlangpackupdater</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vscnlangpackupdater#10107</guid>
+    <pubDate>Tue, 22 Dec 2026 02:18:38 -0000</pubDate>
+    <description>VintageStory-Chinese-Language-Package Updater（中文汉化包自动更新器）</description>
+  </item>
+  <item>
+    <title>Vintage Story Chinese Language Pack</title>
+    <link>https://mods.vintagestory.at/show/mod/vscnlangpack</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vscnlangpack#9660</guid>
+    <pubDate>Tue, 22 Dec 2026 02:18:11 -0000</pubDate>
+    <description>Vintage Story Chinese Language Pack（复古物语中文社区汉化包）</description>
+  </item>
+  <item>
+    <title>Orcafolk Tweak</title>
+    <link>https://mods.vintagestory.at/show/mod/10383</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/10383#10383</guid>
+    <pubDate>Tue, 22 Dec 2026 02:09:37 -0000</pubDate>
+    <description>Tweak of the original mod Orcafolk</description>
+  </item>
+  <item>
+    <title>Alegacy Quest Framework</title>
+    <link>https://mods.vintagestory.at/show/mod/alegacyquestframework</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/alegacyquestframework#6609</guid>
+    <pubDate>Tue, 22 Dec 2026 01:36:40 -0000</pubDate>
+    <description>Alegacy Quest Framework is a full-featured quest and boss combat engine for Vintage Story.</description>
+  </item>
+  <item>
+    <title>Alegacy SteamWorks 2.0</title>
+    <link>https://mods.vintagestory.at/show/mod/alegacysteamworks</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/alegacysteamworks#13423</guid>
+    <pubDate>Tue, 22 Dec 2026 01:34:07 -0000</pubDate>
+    <description>Steam industry: workshops, mining, heating, radio &amp; a full fleet for road, rail, sea, depths &amp; sky.</description>
+  </item>
+  <item>
+    <title>Cumulative Irrigation</title>
+    <link>https://mods.vintagestory.at/show/mod/cumulativeirrigation</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cumulativeirrigation#14457</guid>
+    <pubDate>Tue, 22 Dec 2026 01:27:20 -0000</pubDate>
+    <description>More realistic farmland irrigation through cumulative moisture from nearby water sources.</description>
+  </item>
+  <item>
+    <title>Vintage Aging</title>
+    <link>https://mods.vintagestory.at/show/mod/vintageaging</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintageaging#10206</guid>
+    <pubDate>Tue, 22 Dec 2026 01:26:24 -0000</pubDate>
+    <description>Tracks player in-game age, applies a probabilistic death-roll system and lives system.</description>
+  </item>
+  <item>
+    <title>Morecreatures</title>
+    <link>https://mods.vintagestory.at/show/mod/morecr</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/morecr#14107</guid>
+    <pubDate>Tue, 22 Dec 2026 01:15:55 -0000</pubDate>
+    <description>Add some other creatures to the game</description>
+  </item>
+  <item>
+    <title>Ashen Legacy: Zenith</title>
+    <link>https://mods.vintagestory.at/show/mod/alzenith</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/alzenith#13290</guid>
+    <pubDate>Tue, 22 Dec 2026 00:56:39 -0000</pubDate>
+    <description>Alegacy server quest pack</description>
+  </item>
+  <item>
+    <title>Alegacy Curiosities</title>
+    <link>https://mods.vintagestory.at/show/mod/alegacycuriosities</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/alegacycuriosities#13291</guid>
+    <pubDate>Tue, 22 Dec 2026 00:54:26 -0000</pubDate>
+    <description>Working furniture, doors, lights, baths and storage, plus a design bench for your own rugs and art.</description>
+  </item>
+  <item>
+    <title>Alegacy: Foundation</title>
+    <link>https://mods.vintagestory.at/show/mod/albase</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/albase#6694</guid>
+    <pubDate>Tue, 22 Dec 2026 00:49:53 -0000</pubDate>
+    <description>Foundation quest pack for the Alegacy Server.</description>
+  </item>
+  <item>
+    <title>Alegacy Server: Patches</title>
+    <link>https://mods.vintagestory.at/show/mod/6997</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/6997#6997</guid>
+    <pubDate>Tue, 22 Dec 2026 00:49:13 -0000</pubDate>
+    <description>targeted patches for the Alegacy server setup</description>
+  </item>
+  <item>
+    <title>Alegacy Claims</title>
+    <link>https://mods.vintagestory.at/show/mod/alegacyclaims</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/alegacyclaims#12279</guid>
+    <pubDate>Tue, 22 Dec 2026 00:48:30 -0000</pubDate>
+    <description>Chunk-aligned land claims managed on a world map: grant build and use access per player or group.</description>
+  </item>
+  <item>
+    <title>Arcanum Lib</title>
+    <link>https://mods.vintagestory.at/show/mod/arcanumlib</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/arcanumlib#11325</guid>
+    <pubDate>Tue, 22 Dec 2026 00:47:55 -0000</pubDate>
+    <description>A shared utility library for Vintage Story: HUD, particles, effects, persistence, and more.</description>
+  </item>
+  <item>
+    <title>Wilderlands Winter</title>
+    <link>https://mods.vintagestory.at/show/mod/12678</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12678#12678</guid>
+    <pubDate>Tue, 22 Dec 2026 00:25:31 -0000</pubDate>
+    <description>realistic snow, ice, skiing, snowshoes, snow goggles, blizzards, cold water shock, icebergs, sea ice</description>
+  </item>
+  <item>
+    <title>Harsh Winter</title>
+    <link>https://mods.vintagestory.at/show/mod/14654</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14654#14654</guid>
+    <pubDate>Tue, 22 Dec 2026 00:09:37 -0000</pubDate>
+    <description>Winter difficulty tweaks for hardcore players.</description>
+  </item>
+  <item>
+    <title>CobbsClasses</title>
+    <link>https://mods.vintagestory.at/show/mod/cobbsclasses</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cobbsclasses#14067</guid>
+    <pubDate>Mon, 21 Dec 2026 23:38:45 -0000</pubDate>
+    <description>Class mod with some cool bonuses and designs I haven't seen other class mods attempt</description>
+  </item>
+  <item>
+    <title>AttributeLib</title>
+    <link>https://mods.vintagestory.at/show/mod/attributelib</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/attributelib#14140</guid>
+    <pubDate>Mon, 21 Dec 2026 23:37:35 -0000</pubDate>
+    <description>A library for adding attributes to things</description>
   </item>
   <item>
     <title>Skinning Animation</title>
     <link>https://mods.vintagestory.at/show/mod/skinninganimation</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/skinninganimation#14702</guid>
-    <pubDate>Mon, 21 Dec 2026 20:56:02 -0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 23:35:54 -0000</pubDate>
     <description>Your character kneels and cuts the animal open. The hide opens and blood drips.</description>
   </item>
   <item>
-    <title>Recipe Vintage</title>
-    <link>https://mods.vintagestory.at/show/mod/recipevintage</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/recipevintage#14701</guid>
-    <pubDate>Mon, 21 Dec 2026 20:55:19 -0000</pubDate>
-    <description>Press R on any item to see how to get it, or U to see what it is used for.</description>
+    <title>Vintage Vampirism</title>
+    <link>https://mods.vintagestory.at/show/mod/10330</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/10330#10330</guid>
+    <pubDate>Mon, 21 Dec 2026 23:20:13 -0000</pubDate>
+    <description>Opt-in vampirism system.</description>
   </item>
   <item>
-    <title>Mod Settings Vintage</title>
-    <link>https://mods.vintagestory.at/show/mod/modsettingsvintage</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/modsettingsvintage#14700</guid>
-    <pubDate>Mon, 21 Dec 2026 20:54:31 -0000</pubDate>
-    <description>Adds a Mod Settings screen to turn mods on or off and edit their keys and config files.</description>
+    <title>Places To Go</title>
+    <link>https://mods.vintagestory.at/show/mod/placestogo</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/placestogo#14551</guid>
+    <pubDate>Mon, 21 Dec 2026 23:15:52 -0000</pubDate>
+    <description>Reworks world generation so the terrain looks like it was formed by geological events.</description>
   </item>
   <item>
-    <title>VeinMine Vintage</title>
-    <link>https://mods.vintagestory.at/show/mod/veinmine</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/veinmine#14699</guid>
-    <pubDate>Mon, 21 Dec 2026 20:52:39 -0000</pubDate>
-    <description>Hold a key and break an ore with a pickaxe to mine the whole vein at once.</description>
+    <title>Expanded Gladius</title>
+    <link>https://mods.vintagestory.at/show/mod/expandedgladius</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/expandedgladius#8117</guid>
+    <pubDate>Mon, 21 Dec 2026 23:07:39 -0000</pubDate>
+    <description>Adds a gladius, a viable alternative to the falx.</description>
   </item>
   <item>
-    <title>Handwork</title>
-    <link>https://mods.vintagestory.at/show/mod/handwork</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/handwork#14522</guid>
-    <pubDate>Mon, 21 Dec 2026 20:49:25 -0000</pubDate>
-    <description>Tune knapping, clay forming, smithing, panning and chiseling speeds. Includes hold-to-auto.</description>
+    <title>Improved Handbook</title>
+    <link>https://mods.vintagestory.at/show/mod/improvedhandbook</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/improvedhandbook#14674</guid>
+    <pubDate>Mon, 21 Dec 2026 23:05:14 -0000</pubDate>
+    <description>Card views for the Survival Handbook and a much faster search with vanilla-identical results</description>
   </item>
   <item>
-    <title>Mold Frame</title>
-    <link>https://mods.vintagestory.at/show/mod/moldframe</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/moldframe#13880</guid>
-    <pubDate>Mon, 21 Dec 2026 20:47:46 -0000</pubDate>
-    <description>Store and use your tool molds in one place.</description>
-  </item>
-  <item>
-    <title>Boric Alchemy</title>
-    <link>https://mods.vintagestory.at/show/mod/5577</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/5577#5577</guid>
-    <pubDate>Mon, 21 Dec 2026 20:36:03 -0000</pubDate>
-    <description>Plausible chemistry and mad science; low to no automation! Welcome to the alchemists' guild &lt;3 </description>
-  </item>
-  <item>
-    <title>AutoMapMarker</title>
-    <link>https://mods.vintagestory.at/show/mod/amm</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/amm#14608</guid>
-    <pubDate>Mon, 21 Dec 2026 20:21:36 -0000</pubDate>
-    <description>Auto Map Marker, to access the gui alt + m</description>
-  </item>
-  <item>
-    <title>RoyDdraig DragonFix</title>
-    <link>https://mods.vintagestory.at/show/mod/14276</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14276#14276</guid>
-    <pubDate>Mon, 21 Dec 2026 19:56:51 -0000</pubDate>
-    <description>For private server</description>
-  </item>
-  <item>
-    <title>Physical Trading Network</title>
-    <link>https://mods.vintagestory.at/show/mod/13788</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13788#13788</guid>
-    <pubDate>Mon, 21 Dec 2026 19:56:41 -0000</pubDate>
-    <description>Trade with other players through the world's traders: post offers, buy, sell and collect.</description>
-  </item>
-  <item>
-    <title>Wild Birds</title>
-    <link>https://mods.vintagestory.at/show/mod/14690</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14690#14690</guid>
-    <pubDate>Mon, 21 Dec 2026 19:50:37 -0000</pubDate>
-    <description>Twelve small wild birds that really fly, sing at dawn, nest, and can be caught, caged and hunted.</description>
-  </item>
-  <item>
-    <title>No Indoor Fog Fix</title>
-    <link>https://mods.vintagestory.at/show/mod/noindoorfog</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/noindoorfog#6064</guid>
-    <pubDate>Mon, 21 Dec 2026 19:48:18 -0000</pubDate>
-    <description>Get rid of fog in your home! Removes fog from indoors!</description>
-  </item>
-  <item>
-    <title>SurvQuest</title>
-    <link>https://mods.vintagestory.at/show/mod/14698</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14698#14698</guid>
-    <pubDate>Mon, 21 Dec 2026 19:40:44 -0000</pubDate>
-    <description>custom server quest pack based on Alegacy Quest Framework.</description>
-  </item>
-  <item>
-    <title>Signals Link YTT</title>
-    <link>https://mods.vintagestory.at/show/mod/signalslinkytt</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/signalslinkytt#11916</guid>
-    <pubDate>Mon, 21 Dec 2026 19:32:58 -0000</pubDate>
-    <description>Bridge mod: Signals Link docks load and unload Yang's Transport Tycoon trains automatically.</description>
-  </item>
-  <item>
-    <title>DZ Rozhraní</title>
-    <link>https://mods.vintagestory.at/show/mod/dzrozhrani</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/dzrozhrani#14661</guid>
-    <pubDate>Mon, 21 Dec 2026 19:25:47 -0000</pubDate>
-    <description>Player profile, membership, balance and quests for the VintageDC server.</description>
-  </item>
-  <item>
-    <title>ADVANCED METALLURGY</title>
-    <link>https://mods.vintagestory.at/show/mod/14688</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14688#14688</guid>
-    <pubDate>Mon, 21 Dec 2026 19:20:16 -0000</pubDate>
-    <description>Expand metalworking with copper, iron and steel tempering furnaces, oil quenching and a risk-reward</description>
-  </item>
-  <item>
-    <title>Tulacz</title>
-    <link>https://mods.vintagestory.at/show/mod/tulacz</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/tulacz#14697</guid>
-    <pubDate>Mon, 21 Dec 2026 18:48:11 -0000</pubDate>
-    <description>For testing purposes only</description>
+    <title>Vintage Healing</title>
+    <link>https://mods.vintagestory.at/show/mod/vsheal</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vsheal#11190</guid>
+    <pubDate>Mon, 21 Dec 2026 22:57:26 -0000</pubDate>
+    <description>Adds antiseptic, slow healing poultices and bandages.</description>
   </item>
 </channel>
 </rss>
