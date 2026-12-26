@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Sat, 26 Dec 2026 12:38:05 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 17:56:45 +0000</lastBuildDate>
   <item>
-    <title>Herbal Infusions: Storage</title>
-    <link>https://mods.vintagestory.at/show/mod/14897</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14897#14897</guid>
-    <pubDate>Sat, 26 Dec 2026 12:12:17 -0000</pubDate>
-    <description>Expanded Themed Storage for Herbal Infusions</description>
+    <title>Accessibility Tweaks No Brightness</title>
+    <link>https://mods.vintagestory.at/show/mod/14916</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14916#14916</guid>
+    <pubDate>Sat, 26 Dec 2026 17:45:16 -0000</pubDate>
+    <description>Disables the scene brightness setting and .nv command of Accessibility Tweaks</description>
   </item>
   <item>
-    <title>Herbal Infusions: Medicinals (Alpha)</title>
-    <link>https://mods.vintagestory.at/show/mod/14609</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14609#14609</guid>
-    <pubDate>Sat, 26 Dec 2026 12:10:35 -0000</pubDate>
-    <description>An addon for Herbal Infusions - Historic Medicinals</description>
+    <title>Tidy Inventories and Auto Crafting</title>
+    <link>https://mods.vintagestory.at/show/mod/tidyinventories</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/tidyinventories#14915</guid>
+    <pubDate>Sat, 26 Dec 2026 17:32:49 -0000</pubDate>
+    <description>Autosort all of your chests, and autocraft from chests with + in handbook.</description>
   </item>
   <item>
-    <title>Herbal Infusions: Smokeables (Alpha)</title>
-    <link>https://mods.vintagestory.at/show/mod/14611</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14611#14611</guid>
-    <pubDate>Sat, 26 Dec 2026 12:10:11 -0000</pubDate>
-    <description>An addon for Herbal Infusions  - Herbal Cigars and Cigs</description>
+    <title>Backpack Race Fix</title>
+    <link>https://mods.vintagestory.at/show/mod/backpackracefix</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/backpackracefix#14914</guid>
+    <pubDate>Sat, 26 Dec 2026 17:28:00 -0000</pubDate>
+    <description>Stops backpack crashes in multiplayer and keeps the extra XSkills backpack slots working.</description>
+  </item>
+  <item>
+    <title>Empty Hand Crash Fix</title>
+    <link>https://mods.vintagestory.at/show/mod/emptyhandcrashfix</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/emptyhandcrashfix#14913</guid>
+    <pubDate>Sat, 26 Dec 2026 17:27:15 -0000</pubDate>
+    <description>Fixes the crash when you put your last metal tool or tool head on a pile beside water.</description>
+  </item>
+  <item>
+    <title>Coordinate Leak Fix</title>
+    <link>https://mods.vintagestory.at/show/mod/14912</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14912#14912</guid>
+    <pubDate>Sat, 26 Dec 2026 17:18:33 -0000</pubDate>
+    <description>Hides coordinates from client logs and the console</description>
+  </item>
+  <item>
+    <title>Everwild Terrain</title>
+    <link>https://mods.vintagestory.at/show/mod/everwildterrain</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/everwildterrain#14712</guid>
+    <pubDate>Sat, 26 Dec 2026 17:18:09 -0000</pubDate>
+    <description>Open Valleys Rolling Hills and Mountain Ranges on 384 World height</description>
+  </item>
+  <item>
+    <title>HidewaterFix</title>
+    <link>https://mods.vintagestory.at/show/mod/hidewaterfix</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/hidewaterfix#14880</guid>
+    <pubDate>Sat, 26 Dec 2026 17:14:04 -0000</pubDate>
+    <description>Removes weird shadows in the water caused by hidewater mesh from boats</description>
+  </item>
+  <item>
+    <title>Water Type HUD</title>
+    <link>https://mods.vintagestory.at/show/mod/watertypehud</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/watertypehud#14901</guid>
+    <pubDate>Sat, 26 Dec 2026 17:05:52 -0000</pubDate>
+    <description>Shows if the water you look at is rapids or regular, and source or flowing. AI-made.</description>
+  </item>
+  <item>
+    <title>Season Hold</title>
+    <link>https://mods.vintagestory.at/show/mod/seasonhold</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/seasonhold#14895</guid>
+    <pubDate>Sat, 26 Dec 2026 17:05:28 -0000</pubDate>
+    <description>Seasons only advance while enough players are online. Days, crops and animals carry on. AI-made.</description>
+  </item>
+  <item>
+    <title>Content Tester for Mira Server</title>
+    <link>https://mods.vintagestory.at/show/mod/13675</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13675#13675</guid>
+    <pubDate>Sat, 26 Dec 2026 17:03:43 -0000</pubDate>
+    <description>Just some content testing for my personal server</description>
+  </item>
+  <item>
+    <title>Vein Sight</title>
+    <link>https://mods.vintagestory.at/show/mod/veinsight</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/veinsight#14281</guid>
+    <pubDate>Sat, 26 Dec 2026 16:55:41 -0000</pubDate>
+    <description>The prospecting pick's node search makes the ore it found pulse through the rock.</description>
+  </item>
+  <item>
+    <title>NenaBlock - Browser Model Editor</title>
+    <link>https://mods.vintagestory.at/show/mod/nenablock</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/nenablock#13146</guid>
+    <pubDate>Sat, 26 Dec 2026 16:54:40 -0000</pubDate>
+    <description>Build, paint and animate Vintage Story models in your browser. Free editor with 33 video lessons.</description>
+  </item>
+  <item>
+    <title>Deutsches Erbe</title>
+    <link>https://mods.vintagestory.at/show/mod/deutscheserbe</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/deutscheserbe#14909</guid>
+    <pubDate>Sat, 26 Dec 2026 16:44:15 -0000</pubDate>
+    <description>Corn farming, German-American food, an Iron Silo and a butter churn. Made with AI assistance.</description>
+  </item>
+  <item>
+    <title>𝓦𝓻𝓲𝓽𝓽𝓮𝓷 𝓦𝓸𝓻𝓭 - parchment and book overhaul</title>
+    <link>https://mods.vintagestory.at/show/mod/writtenword</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/writtenword#12602</guid>
+    <pubDate>Sat, 26 Dec 2026 16:37:16 -0000</pubDate>
+    <description>Parchment and book overhaul. Parchments can be placed on walls, adds nickname-only signatures</description>
   </item>
   <item>
     <title>Herbal Infusions: Injuries and Ailments (Alpha)</title>
     <link>https://mods.vintagestory.at/show/mod/14806</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14806#14806</guid>
-    <pubDate>Sat, 26 Dec 2026 12:09:31 -0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 16:30:16 -0000</pubDate>
     <description>Falls, fights, fire, frost, bad food and the cold can now leave you with an injury or an ailment</description>
+  </item>
+  <item>
+    <title>VSFCivics</title>
+    <link>https://mods.vintagestory.at/show/mod/14134</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14134#14134</guid>
+    <pubDate>Sat, 26 Dec 2026 16:24:35 -0000</pubDate>
+    <description>Civics mod for the VSF Server</description>
+  </item>
+  <item>
+    <title>RecyclingTools</title>
+    <link>https://mods.vintagestory.at/show/mod/4041</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/4041#4041</guid>
+    <pubDate>Sat, 26 Dec 2026 16:17:05 -0000</pubDate>
+    <description>Be eco-friendly and don't waste - recycle your old tools into valuable resources!</description>
+  </item>
+  <item>
+    <title>5 Shirts Mod</title>
+    <link>https://mods.vintagestory.at/show/mod/14908</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14908#14908</guid>
+    <pubDate>Sat, 26 Dec 2026 15:55:59 -0000</pubDate>
+    <description>You can wear an additional 5 shirts</description>
   </item>
   <item>
     <title>EternalS: ConfiGUI</title>
     <link>https://mods.vintagestory.at/show/mod/eternalsconfigui</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/eternalsconfigui#8893</guid>
-    <pubDate>Sat, 26 Dec 2026 12:08:04 -0000</pubDate>
+    <pubDate>Sat, 26 Dec 2026 15:49:42 -0000</pubDate>
     <description>Client-side vanilla GUI customizer</description>
   </item>
   <item>
-    <title>Specialized Classes</title>
-    <link>https://mods.vintagestory.at/show/mod/specializedclasses</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/specializedclasses#6998</guid>
-    <pubDate>Sat, 26 Dec 2026 11:38:33 -0000</pubDate>
-    <description>15 new classes that are the best in their fields by a large margin, with major but specific buffs</description>
+    <title>RustSkyUaTranslation</title>
+    <link>https://mods.vintagestory.at/show/mod/rsuatranslation</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/rsuatranslation#14726</guid>
+    <pubDate>Sat, 26 Dec 2026 15:39:35 -0000</pubDate>
+    <description>Українська локалізація на моди нашого сервера Rust Sky</description>
   </item>
   <item>
-    <title>Locks Make Sense</title>
-    <link>https://mods.vintagestory.at/show/mod/locksmakesense</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/locksmakesense#14785</guid>
-    <pubDate>Sat, 26 Dec 2026 11:37:51 -0000</pubDate>
-    <description>«I could've sworn I left it right here.»</description>
+    <title>Handbook Speedup</title>
+    <link>https://mods.vintagestory.at/show/mod/handbookspeedup</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/handbookspeedup#14878</guid>
+    <pubDate>Sat, 26 Dec 2026 14:53:27 -0000</pubDate>
+    <description>Removes the long freeze when you first open the handbook in large modpacks. Supports Questline.</description>
   </item>
   <item>
-    <title>ReRusted</title>
-    <link>https://mods.vintagestory.at/show/mod/14894</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14894#14894</guid>
-    <pubDate>Sat, 26 Dec 2026 11:36:42 -0000</pubDate>
-    <description>Protects bedrooms and connected rooms from rifts and overhauls rust creature spawning</description>
+    <title>Frontier Crafting</title>
+    <link>https://mods.vintagestory.at/show/mod/14907</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14907#14907</guid>
+    <pubDate>Sat, 26 Dec 2026 14:44:48 -0000</pubDate>
+    <description>Reduces crafting-grid recipe-search overhead in heavily modded worlds.</description>
   </item>
   <item>
-    <title>Vintage Turbolift</title>
-    <link>https://mods.vintagestory.at/show/mod/14626</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14626#14626</guid>
-    <pubDate>Sat, 26 Dec 2026 11:28:58 -0000</pubDate>
-    <description>A Turbolift. An elevator that goes in all directions.</description>
+    <title>Smart TV</title>
+    <link>https://mods.vintagestory.at/show/mod/smarttv</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/smarttv#12250</guid>
+    <pubDate>Sat, 26 Dec 2026 14:37:40 -0000</pubDate>
+    <description>This mod adds a flat screen wall mounted tv that is resizable. Only available in the creative menu</description>
   </item>
   <item>
-    <title>Arcanum: Living Dungeons</title>
-    <link>https://mods.vintagestory.at/show/mod/archdungeons</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/archdungeons#14741</guid>
-    <pubDate>Sat, 26 Dec 2026 11:25:49 -0000</pubDate>
-    <description>Living labyrinths of ranks D to S: they grow, breed monsters, send raids and come back to life.</description>
+    <title>Waywright - NPC Pathfinding Library</title>
+    <link>https://mods.vintagestory.at/show/mod/waywright</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/waywright#14906</guid>
+    <pubDate>Sat, 26 Dec 2026 14:35:58 -0000</pubDate>
+    <description>NPCs from any mod use stairs, slopes, doors and ladders, and find a way round. Server-side only.</description>
   </item>
   <item>
-    <title>Arcanum: Maritime Ports</title>
-    <link>https://mods.vintagestory.at/show/mod/archports</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/archports#14595</guid>
-    <pubDate>Sat, 26 Dec 2026 11:24:36 -0000</pubDate>
-    <description>Tall ships, fourteen harbours, money that floats, and masters who teach whoever beats them.</description>
+    <title>Bush Trait Marker</title>
+    <link>https://mods.vintagestory.at/show/mod/bushtraitmarker</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/bushtraitmarker#14898</guid>
+    <pubDate>Sat, 26 Dec 2026 14:27:47 -0000</pubDate>
+    <description>Highlights berry bushes and cuttings by their traits, in colors you choose. AI-made.</description>
   </item>
   <item>
-    <title>Arcanum: Fishing</title>
-    <link>https://mods.vintagestory.at/show/mod/archfishing</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/archfishing#14776</guid>
-    <pubDate>Sat, 26 Dec 2026 11:23:34 -0000</pubDate>
-    <description>Fight big fish on a line, set nets, weirs and traps, fish under the ice, tame a cormorant.</description>
+    <title>Resin Marker</title>
+    <link>https://mods.vintagestory.at/show/mod/resinmarker</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/resinmarker#14899</guid>
+    <pubDate>Sat, 26 Dec 2026 14:27:41 -0000</pubDate>
+    <description>Highlights trees with resin and shows whether it is ready to harvest. AI-made.</description>
   </item>
   <item>
-    <title>Seraph Achievements</title>
-    <link>https://mods.vintagestory.at/show/mod/samod</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/samod#14815</guid>
-    <pubDate>Sat, 26 Dec 2026 11:23:18 -0000</pubDate>
-    <description>In-game journal and achievement</description>
+    <title>Trader Marker</title>
+    <link>https://mods.vintagestory.at/show/mod/tradermarker</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/tradermarker#14900</guid>
+    <pubDate>Sat, 26 Dec 2026 14:27:36 -0000</pubDate>
+    <description>Adds a map waypoint for every trader you come near, named after their type. AI-made.</description>
   </item>
   <item>
-    <title>Arcanum: Falling Star</title>
-    <link>https://mods.vintagestory.at/show/mod/archmeteor</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/archmeteor#14859</guid>
-    <pubDate>Sat, 26 Dec 2026 11:23:15 -0000</pubDate>
-    <description>Keep an eye on the sky.</description>
+    <title>Herbal Infusions: Medicinals (Alpha)</title>
+    <link>https://mods.vintagestory.at/show/mod/14609</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14609#14609</guid>
+    <pubDate>Sat, 26 Dec 2026 14:27:30 -0000</pubDate>
+    <description>An addon for Herbal Infusions - Historic Medicinals</description>
   </item>
   <item>
-    <title>Arcanum: Dreams</title>
-    <link>https://mods.vintagestory.at/show/mod/archdreams</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/archdreams#14820</guid>
-    <pubDate>Sat, 26 Dec 2026 11:22:57 -0000</pubDate>
-    <description>Some nights your eyelids grow heavy before you are tired.</description>
+    <title>Fertile Soil Finder</title>
+    <link>https://mods.vintagestory.at/show/mod/fertilesoilfinder</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/fertilesoilfinder#14902</guid>
+    <pubDate>Sat, 26 Dec 2026 14:27:25 -0000</pubDate>
+    <description>Shows the direction and distance to the nearest high fertility soil. AI-made.</description>
   </item>
   <item>
-    <title>Arcanum: Melee Mastery</title>
-    <link>https://mods.vintagestory.at/show/mod/archaura</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/archaura#14826</guid>
-    <pubDate>Sat, 26 Dec 2026 11:22:36 -0000</pubDate>
-    <description>Fencing with real weight: lead the blade with the mouse, parry, roll, learn 65 techniques.</description>
-  </item>
-  <item>
-    <title>Roll-up bed (mattresses)</title>
-    <link>https://mods.vintagestory.at/show/mod/7739</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/7739#7739</guid>
-    <pubDate>Sat, 26 Dec 2026 11:22:20 -0000</pubDate>
-    <description>Roll-up beds, suitable for transport by palfrey</description>
-  </item>
-  <item>
-    <title>Arcanum: Epic Voice Spells</title>
-    <link>https://mods.vintagestory.at/show/mod/arcanumvoicespells</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/arcanumvoicespells#14740</guid>
-    <pubDate>Sat, 26 Dec 2026 11:22:18 -0000</pubDate>
-    <description>Read a verse aloud and it becomes a spell. 99 spells, a living grimoire, staves and a Mage class.</description>
-  </item>
-  <item>
-    <title>Metallurgy</title>
-    <link>https://mods.vintagestory.at/show/mod/7355</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/7355#7355</guid>
-    <pubDate>Sat, 26 Dec 2026 11:22:05 -0000</pubDate>
-    <description>This modification adds vanilla elements in metal versions ... and more.</description>
-  </item>
-  <item>
-    <title>Arcanum: Artifacts</title>
-    <link>https://mods.vintagestory.at/show/mod/archartifacts</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/archartifacts#14823</guid>
-    <pubDate>Sat, 26 Dec 2026 11:21:57 -0000</pubDate>
-    <description>Cut gems, carve runes and build staffs by hand. The finished item casts without a word.</description>
-  </item>
-  <item>
-    <title>Arcanum: Bonded Hands</title>
-    <link>https://mods.vintagestory.at/show/mod/archthralls</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/archthralls#14865</guid>
-    <pubDate>Sat, 26 Dec 2026 11:21:40 -0000</pubDate>
-    <description>Hire hands with a name, a mood and a past. They farm, dig, smith and make pots. Care, or they run.</description>
-  </item>
-  <item>
-    <title>Extended creation</title>
-    <link>https://mods.vintagestory.at/show/mod/3576</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/3576#3576</guid>
-    <pubDate>Sat, 26 Dec 2026 11:21:36 -0000</pubDate>
-    <description>Additional blocks and recipes</description>
-  </item>
-  <item>
-    <title>Arcanum: Politics</title>
-    <link>https://mods.vintagestory.at/show/mod/archpolitics</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/archpolitics#14593</guid>
-    <pubDate>Sat, 26 Dec 2026 11:20:18 -0000</pubDate>
-    <description>Found a nation, draw its borders, pass laws, collect taxes and go to war by agreement.</description>
-  </item>
-  <item>
-    <title>EverythingOptimisation</title>
-    <link>https://mods.vintagestory.at/show/mod/everythingoptimisation</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/everythingoptimisation#14529</guid>
-    <pubDate>Sat, 26 Dec 2026 11:19:33 -0000</pubDate>
-    <description>Optimises a few components in the game around what I find when playing vanilla and modded servers.</description>
-  </item>
-  <item>
-    <title>Sawdust &amp; Soup</title>
-    <link>https://mods.vintagestory.at/show/mod/sawdustsoup</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/sawdustsoup#14747</guid>
-    <pubDate>Sat, 26 Dec 2026 11:18:51 -0000</pubDate>
-    <description>Adds sawdust, a burnable woodworking byproduct, and a way for it to be used in food!</description>
-  </item>
-  <item>
-    <title>Seraph Technology Tree</title>
-    <link>https://mods.vintagestory.at/show/mod/sttmod</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/sttmod#14816</guid>
-    <pubDate>Sat, 26 Dec 2026 11:09:50 -0000</pubDate>
-    <description>Press N to see what your territory has learned and what to build or do next.</description>
-  </item>
-  <item>
-    <title>Terrain Sampler Lib</title>
-    <link>https://mods.vintagestory.at/show/mod/algernonsterrainsampler</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/algernonsterrainsampler#7799</guid>
-    <pubDate>Sat, 26 Dec 2026 10:57:46 -0000</pubDate>
-    <description>Library that lets you quickly see what terrain looks like anywhere in the world</description>
-  </item>
-  <item>
-    <title>Ricochet</title>
-    <link>https://mods.vintagestory.at/show/mod/ricochet</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ricochet#13837</guid>
-    <pubDate>Sat, 26 Dec 2026 10:38:01 -0000</pubDate>
-    <description>Ricochet client mod for Aegis Networks</description>
-  </item>
-  <item>
-    <title>Impact Story</title>
-    <link>https://mods.vintagestory.at/show/mod/anvilrhythm</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/anvilrhythm#14893</guid>
-    <pubDate>Sat, 26 Dec 2026 10:28:29 -0000</pubDate>
-    <description>Time your click on every fifth hammer hit for a huge swing and an anime impact frame.</description>
-  </item>
-  <item>
-    <title>No Lore Creatures</title>
-    <link>https://mods.vintagestory.at/show/mod/4767</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/4767#4767</guid>
-    <pubDate>Sat, 26 Dec 2026 10:25:15 -0000</pubDate>
-    <description>Disables all standard lore creatures.</description>
+    <title>Wood Turning</title>
+    <link>https://mods.vintagestory.at/show/mod/14795</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14795#14795</guid>
+    <pubDate>Sat, 26 Dec 2026 14:21:50 -0000</pubDate>
+    <description>Allows you to turn wood like the Good Lord intended.</description>
   </item>
 </channel>
 </rss>
