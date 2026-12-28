@@ -4,216 +4,216 @@
   <title>Vintage Story Mod DB - Latest Updates</title>
   <link>https://mods.vintagestory.at/</link>
   <description>Newest mod releases and updates from the Vintage Story Mod DB</description>
-  <lastBuildDate>Sun, 27 Dec 2026 20:29:03 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 00:43:45 +0000</lastBuildDate>
   <item>
-    <title>Spotify Inventory Menu</title>
-    <link>https://mods.vintagestory.at/show/mod/14961</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14961#14961</guid>
-    <pubDate>Sun, 27 Dec 2026 20:21:17 -0000</pubDate>
-    <description>Makes for a better Spotify experience on RP servers.</description>
+    <title>Butchering - Cut the Fat Compat</title>
+    <link>https://mods.vintagestory.at/show/mod/butcheringcutthefat</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/butcheringcutthefat#14665</guid>
+    <pubDate>Mon, 28 Dec 2026 00:42:43 -0000</pubDate>
+    <description>Changes the Black Pudding recipe to accept the cut fat chunks, while adding a bulk recipe with fat.</description>
   </item>
   <item>
-    <title>Bixo cat_tron7 edit</title>
-    <link>https://mods.vintagestory.at/show/mod/14928</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14928#14928</guid>
-    <pubDate>Sun, 27 Dec 2026 20:05:37 -0000</pubDate>
-    <description>Very minor trait edit to OfflineFox's Wonderful Bixo mod</description>
+    <title>Rendered Fatty Candles</title>
+    <link>https://mods.vintagestory.at/show/mod/renderedfattycandles</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/renderedfattycandles#14852</guid>
+    <pubDate>Mon, 28 Dec 2026 00:36:41 -0000</pubDate>
+    <description>Adds a cooking pot recipe to craft candles using rendered fat and flax twine.</description>
+  </item>
+  <item>
+    <title>dBlueFalcon Essentials Mod</title>
+    <link>https://mods.vintagestory.at/show/mod/dbluefalconessentials</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/dbluefalconessentials#14706</guid>
+    <pubDate>Mon, 28 Dec 2026 00:21:04 -0000</pubDate>
+    <description>Repair tools, restore chiseled blocks, customize pickup, and improve jars, inventory, maps, and UI.</description>
+  </item>
+  <item>
+    <title>ProsperCraft Village Quest Markers for Hearth &amp; Hold</title>
+    <link>https://mods.vintagestory.at/show/mod/prosperquestmarkers</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/prosperquestmarkers#14650</guid>
+    <pubDate>Mon, 28 Dec 2026 00:17:27 -0000</pubDate>
+    <description>Hearth &amp; Hold add-on. Spot your quest giver and see when you can turn in a quest at a glance.</description>
+  </item>
+  <item>
+    <title>MikeFix</title>
+    <link>https://mods.vintagestory.at/show/mod/mikefix</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/mikefix#14926</guid>
+    <pubDate>Mon, 28 Dec 2026 00:14:39 -0000</pubDate>
+    <description>A mod that fixes a lot of issues that start to appear in larger modpacks and long playthrus.</description>
+  </item>
+  <item>
+    <title>Ardyn Leveling</title>
+    <link>https://mods.vintagestory.at/show/mod/ardynleveling</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ardynleveling#12761</guid>
+    <pubDate>Mon, 28 Dec 2026 00:06:43 -0000</pubDate>
+    <description>Deep profession-based progression with customizable talent trees and hundreds of unique skills.</description>
+  </item>
+  <item>
+    <title>Detonate Redux - Continued</title>
+    <link>https://mods.vintagestory.at/show/mod/detonatereduxcontinued</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/detonatereduxcontinued#14924</guid>
+    <pubDate>Sun, 27 Dec 2026 23:58:00 -0000</pubDate>
+    <description>Bigger bombs and blasting barrels, ones you can light in your hand and throw. Updated for 1.22.</description>
+  </item>
+  <item>
+    <title>Skills Vintage</title>
+    <link>https://mods.vintagestory.at/show/mod/skillsvintage</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/skillsvintage#14720</guid>
+    <pubDate>Sun, 27 Dec 2026 23:57:43 -0000</pubDate>
+    <description>Replaces character classes with skills that grow as you use them.</description>
+  </item>
+  <item>
+    <title>Vintage Teams</title>
+    <link>https://mods.vintagestory.at/show/mod/vintageteams</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintageteams#14721</guid>
+    <pubDate>Sun, 27 Dec 2026 23:57:21 -0000</pubDate>
+    <description>Create a team, see where your teammates are and share Vintage Guide progress.</description>
+  </item>
+  <item>
+    <title>Drifter Butchering</title>
+    <link>https://mods.vintagestory.at/show/mod/drifterbutchering</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/drifterbutchering#14969</guid>
+    <pubDate>Sun, 27 Dec 2026 23:55:38 -0000</pubDate>
+    <description>Butcher drifters, shivers and bowtorns: flesh, hide, fat and bones. Add-on for Butchering.</description>
   </item>
   <item>
     <title>Serverfixes for Miraserver</title>
     <link>https://mods.vintagestory.at/show/mod/12127</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/12127#12127</guid>
-    <pubDate>Sun, 27 Dec 2026 19:54:32 -0000</pubDate>
+    <pubDate>Sun, 27 Dec 2026 23:53:20 -0000</pubDate>
     <description>My personal server fixes for small issues and errors</description>
   </item>
   <item>
-    <title>Map Sync</title>
-    <link>https://mods.vintagestory.at/show/mod/mapsync</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/mapsync#14559</guid>
-    <pubDate>Sun, 27 Dec 2026 19:42:01 -0000</pubDate>
-    <description>Syncs the world map between multiple players on a server</description>
+    <title>Bird Sync for Mira's Server</title>
+    <link>https://mods.vintagestory.at/show/mod/13939</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13939#13939</guid>
+    <pubDate>Sun, 27 Dec 2026 23:52:54 -0000</pubDate>
+    <description>Syncs some birds</description>
   </item>
   <item>
-    <title>zM Radio</title>
-    <link>https://mods.vintagestory.at/show/mod/zmradio</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/zmradio#13931</guid>
-    <pubDate>Sun, 27 Dec 2026 19:34:44 -0000</pubDate>
-    <description>Temporal Wave-Receiver (77 wood/metal variants) with spinning gear, local albums &amp; online radio.</description>
-  </item>
-  <item>
-    <title>Content Tester for Mira Server</title>
-    <link>https://mods.vintagestory.at/show/mod/13675</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13675#13675</guid>
-    <pubDate>Sun, 27 Dec 2026 19:34:04 -0000</pubDate>
-    <description>Just some content testing for my personal server</description>
-  </item>
-  <item>
-    <title>Eternal Seraph: Dovidarium</title>
-    <link>https://mods.vintagestory.at/show/mod/eternalsdovidarium</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/eternalsdovidarium#11441</guid>
-    <pubDate>Sun, 27 Dec 2026 19:32:13 -0000</pubDate>
-    <description>Faster Handbook and Creative inventory. Bookmark items, pin recipes and fill the crafting grid.</description>
-  </item>
-  <item>
-    <title>Chisel Placement Rotation</title>
-    <link>https://mods.vintagestory.at/show/mod/14035</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14035#14035</guid>
-    <pubDate>Sun, 27 Dec 2026 19:23:42 -0000</pubDate>
-    <description>Makes placed chiseled blocks rotate with your facing, so they no longer work as a compass</description>
-  </item>
-  <item>
-    <title>Waypoints NextGen</title>
-    <link>https://mods.vintagestory.at/show/mod/waypointsnextgen</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/waypointsnextgen#8373</guid>
-    <pubDate>Sun, 27 Dec 2026 19:22:32 -0000</pubDate>
-    <description>Plug and play, +200 icons, new UI, custom HEX colors, icon scaling, outlines and quick-add hotkey</description>
-  </item>
-  <item>
-    <title>Seraph Living Survival Simulation</title>
-    <link>https://mods.vintagestory.at/show/mod/slssmod</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/slssmod#13632</guid>
-    <pubDate>Sun, 27 Dec 2026 19:22:18 -0000</pubDate>
-    <description>A simple survival simulation mod</description>
-  </item>
-  <item>
-    <title>VS raid</title>
-    <link>https://mods.vintagestory.at/show/mod/14945</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14945#14945</guid>
-    <pubDate>Sun, 27 Dec 2026 19:20:49 -0000</pubDate>
-    <description>Test build for a private server: gun raids by train. Needs Modern Arsenal. No support.</description>
-  </item>
-  <item>
-    <title>Camera Add-ons</title>
-    <link>https://mods.vintagestory.at/show/mod/cameraaddons</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/cameraaddons#14454</guid>
-    <pubDate>Sun, 27 Dec 2026 19:16:31 -0000</pubDate>
-    <description>Zoom, third person views, a drone camera, a menu picture and a HUD key that can keep your hands.</description>
-  </item>
-  <item>
-    <title>Burnt Offerings</title>
-    <link>https://mods.vintagestory.at/show/mod/burntofferings</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/burntofferings#14664</guid>
-    <pubDate>Sun, 27 Dec 2026 18:57:42 -0000</pubDate>
-    <description>Burnt offerings with mysterious boons and rewards</description>
-  </item>
-  <item>
-    <title>Eternal Seraph: Backpacks</title>
-    <link>https://mods.vintagestory.at/show/mod/eternalsbackpacks</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/eternalsbackpacks#2160</guid>
-    <pubDate>Sun, 27 Dec 2026 18:50:46 -0000</pubDate>
-    <description>4.0.0-dev.7 FOR TESTING ONLY. Back up your world and player data before updating.</description>
-  </item>
-  <item>
-    <title>Temporal Arsenal</title>
-    <link>https://mods.vintagestory.at/show/mod/temporalarmor</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/temporalarmor#14831</guid>
-    <pubDate>Sun, 27 Dec 2026 18:40:29 -0000</pubDate>
-    <description>Endgame armor, tools, weapons, shield and backpack of Jonas parts and temporal gears.</description>
-  </item>
-  <item>
-    <title>Hide HUD, Keep Hands</title>
-    <link>https://mods.vintagestory.at/show/mod/hidehudkeephands</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/hidehudkeephands#14958</guid>
-    <pubDate>Sun, 27 Dec 2026 18:38:13 -0000</pubDate>
-    <description>One more step on F4: hide the hotbar, minimap and the rest, but keep your hands and held items.</description>
-  </item>
-  <item>
-    <title>Dar's Server Utilities</title>
-    <link>https://mods.vintagestory.at/show/mod/darlemsserverutilities</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/darlemsserverutilities#9433</guid>
-    <pubDate>Sun, 27 Dec 2026 18:36:26 -0000</pubDate>
-    <description>Combines my mods with the intent to be used specifically on Sundered Isles Server</description>
-  </item>
-  <item>
-    <title>CharacterMenu</title>
-    <link>https://mods.vintagestory.at/show/mod/14956</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14956#14956</guid>
-    <pubDate>Sun, 27 Dec 2026 18:31:32 -0000</pubDate>
-    <description>An improved character creation menu featuring categorized races, pixel-art portraits and refined con</description>
-  </item>
-  <item>
-    <title>Clear Bow View</title>
-    <link>https://mods.vintagestory.at/show/mod/clearbowview</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/clearbowview#14953</guid>
-    <pubDate>Sun, 27 Dec 2026 18:20:13 -0000</pubDate>
-    <description>Your shield or lantern no longer blocks your view while you hold a bow. Lanterns still give light.</description>
-  </item>
-  <item>
-    <title>Hide Ore</title>
-    <link>https://mods.vintagestory.at/show/mod/hideore</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/hideore#14952</guid>
-    <pubDate>Sun, 27 Dec 2026 18:10:44 -0000</pubDate>
-    <description>Hide any ore you want or make blocks of your choice indestructible</description>
+    <title>FrontierSharedHorizon</title>
+    <link>https://mods.vintagestory.at/show/mod/sharedhorizon</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/sharedhorizon#14964</guid>
+    <pubDate>Sun, 27 Dec 2026 23:47:04 -0000</pubDate>
+    <description>A distant render mod for existing procedurally generated maps.</description>
   </item>
   <item>
     <title>Mira's Food Tastes</title>
     <link>https://mods.vintagestory.at/show/mod/13640</link>
     <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13640#13640</guid>
-    <pubDate>Sun, 27 Dec 2026 18:07:31 -0000</pubDate>
+    <pubDate>Sun, 27 Dec 2026 23:36:20 -0000</pubDate>
     <description>A test version of a food mod</description>
   </item>
   <item>
-    <title>Aesthetic Firepit</title>
-    <link>https://mods.vintagestory.at/show/mod/aestheticfirepit</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/aestheticfirepit#14879</guid>
-    <pubDate>Sun, 27 Dec 2026 18:00:11 -0000</pubDate>
-    <description>Purely decorative - no fuel required - firepit for cozy vibes</description>
+    <title>Mira's Pain Management Test</title>
+    <link>https://mods.vintagestory.at/show/mod/14683</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14683#14683</guid>
+    <pubDate>Sun, 27 Dec 2026 23:36:02 -0000</pubDate>
+    <description>Mira's Pain Management Test</description>
   </item>
   <item>
-    <title>Rapids Reach</title>
-    <link>https://mods.vintagestory.at/show/mod/rapidsreach</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/rapidsreach#14950</guid>
-    <pubDate>Sun, 27 Dec 2026 17:49:18 -0000</pubDate>
-    <description>Adds configurable horizontal reach to Rapids Water.</description>
+    <title>Content Tester for Mira Server</title>
+    <link>https://mods.vintagestory.at/show/mod/13675</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13675#13675</guid>
+    <pubDate>Sun, 27 Dec 2026 23:35:34 -0000</pubDate>
+    <description>Just some content testing for my personal server</description>
   </item>
   <item>
-    <title>Places To Go</title>
-    <link>https://mods.vintagestory.at/show/mod/placestogo</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/placestogo#14551</guid>
-    <pubDate>Sun, 27 Dec 2026 17:34:24 -0000</pubDate>
-    <description>Reworks world generation so the terrain looks like it was formed by geological events.</description>
+    <title>Wild Birds</title>
+    <link>https://mods.vintagestory.at/show/mod/14690</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14690#14690</guid>
+    <pubDate>Sun, 27 Dec 2026 23:33:30 -0000</pubDate>
+    <description>Twenty-two wild birds that really fly, sing, nest, and can be caught, caged and hunted.</description>
   </item>
   <item>
-    <title>Atlas Worlds</title>
-    <link>https://mods.vintagestory.at/show/mod/atlasworlds</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/atlasworlds#14488</guid>
-    <pubDate>Sun, 27 Dec 2026 16:47:58 -0000</pubDate>
-    <description>World generator: continents, caves, mountains. See your world on a map first and shape it yourself.</description>
+    <title>Mod Settings Vintage</title>
+    <link>https://mods.vintagestory.at/show/mod/modsettingsvintage</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/modsettingsvintage#14700</guid>
+    <pubDate>Sun, 27 Dec 2026 23:28:32 -0000</pubDate>
+    <description>Adds a Mod Settings screen to turn mods on or off and edit their keys and config files.</description>
   </item>
   <item>
-    <title>Wooden Sluice</title>
-    <link>https://mods.vintagestory.at/show/mod/14948</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14948#14948</guid>
-    <pubDate>Sun, 27 Dec 2026 16:35:56 -0000</pubDate>
-    <description>A wooden sluice to automate panning sand, gravel, and bony soil</description>
+    <title>Ricochet</title>
+    <link>https://mods.vintagestory.at/show/mod/ricochet</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/ricochet#13837</guid>
+    <pubDate>Sun, 27 Dec 2026 23:18:48 -0000</pubDate>
+    <description>Ricochet client mod for Aegis Networks</description>
   </item>
   <item>
-    <title>BetterRuins</title>
-    <link>https://mods.vintagestory.at/show/mod/betterruins</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/betterruins#792</guid>
-    <pubDate>Sun, 27 Dec 2026 16:35:25 -0000</pubDate>
-    <description>Adds many new ruins over and underground to your survival game world.</description>
+    <title>Vintage Essentials</title>
+    <link>https://mods.vintagestory.at/show/mod/vintageessentials</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/vintageessentials#14705</guid>
+    <pubDate>Sun, 27 Dec 2026 23:15:41 -0000</pubDate>
+    <description>All-in-one: progression guide, skills, wounds, skinning, vein mining, auto craft, teleport and more.</description>
   </item>
   <item>
-    <title>ChiselSink</title>
-    <link>https://mods.vintagestory.at/show/mod/chiselsink</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/chiselsink#14838</guid>
-    <pubDate>Sun, 27 Dec 2026 16:33:43 -0000</pubDate>
-    <description>For when other chisel tools aren't quite enough: throw the kitchen sink at chiseling.</description>
+    <title>Color Vintage</title>
+    <link>https://mods.vintagestory.at/show/mod/colorvintage</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/colorvintage#14769</guid>
+    <pubDate>Sun, 27 Dec 2026 23:14:55 -0000</pubDate>
+    <description>Paint your character any color on the creation screen: skin, hair, beard, eyes and more.</description>
   </item>
   <item>
-    <title>Immersive Sleep</title>
-    <link>https://mods.vintagestory.at/show/mod/immersivesleep</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/immersivesleep#13797</guid>
-    <pubDate>Sun, 27 Dec 2026 16:11:32 -0000</pubDate>
-    <description>Overhaul of the sleep experience. New stats and mechanics for better immersion and realism.</description>
+    <title>Project Globe</title>
+    <link>https://mods.vintagestory.at/show/mod/projectglobe</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/projectglobe#12167</guid>
+    <pubDate>Sun, 27 Dec 2026 23:12:47 -0000</pubDate>
+    <description>A silly little mod that gives the world wrap around/globe logic.</description>
   </item>
   <item>
-    <title>Fowl Play</title>
-    <link>https://mods.vintagestory.at/show/mod/14742</link>
-    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/14742#14742</guid>
-    <pubDate>Sun, 27 Dec 2026 15:47:12 -0000</pubDate>
-    <description>The Pinnacle of Arena Battlers for Roosters in VS! Battle, Own &amp; Trade with Friends!</description>
+    <title>Settlers, Homes, Industry, Rule &amp; Economy - SHIRE</title>
+    <link>https://mods.vintagestory.at/show/mod/shire</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/shire#14157</guid>
+    <pubDate>Sun, 27 Dec 2026 23:08:18 -0000</pubDate>
+    <description>Settlement mod for fully fledged npcs with the goal to do work the same way a player would</description>
+  </item>
+  <item>
+    <title>Power Armor Paintjobs: Factions</title>
+    <link>https://mods.vintagestory.at/show/mod/poarfactions</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/poarfactions#14968</guid>
+    <pubDate>Sun, 27 Dec 2026 22:55:20 -0000</pubDate>
+    <description>Brotherhood, Enclave and NCR paintjobs for the T-45 and T-51 power armor.</description>
+  </item>
+  <item>
+    <title>Steamwright</title>
+    <link>https://mods.vintagestory.at/show/mod/13585</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13585#13585</guid>
+    <pubDate>Sun, 27 Dec 2026 22:51:13 -0000</pubDate>
+    <description>The Steam Age Has Begun</description>
+  </item>
+  <item>
+    <title>Landships: Multi-turret Terrors Update</title>
+    <link>https://mods.vintagestory.at/show/mod/13246</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13246#13246</guid>
+    <pubDate>Sun, 27 Dec 2026 22:48:16 -0000</pubDate>
+    <description>Adds the heaviest tanks of WW1 and the Interwar period tanks to the game.</description>
+  </item>
+  <item>
+    <title>MathmonnierEvent Blocks</title>
+    <link>https://mods.vintagestory.at/show/mod/13936</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13936#13936</guid>
+    <pubDate>Sun, 27 Dec 2026 22:46:55 -0000</pubDate>
+    <description>⚠️ Event mod: community server use only</description>
+  </item>
+  <item>
+    <title>MathmonnierEvent Trade</title>
+    <link>https://mods.vintagestory.at/show/mod/13954</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13954#13954</guid>
+    <pubDate>Sun, 27 Dec 2026 22:46:32 -0000</pubDate>
+    <description>A tavern keeper with a shared food counter and a fully configurable merchant.</description>
+  </item>
+  <item>
+    <title>Seraph Living Survival Simulation</title>
+    <link>https://mods.vintagestory.at/show/mod/slssmod</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/slssmod#13632</guid>
+    <pubDate>Sun, 27 Dec 2026 22:46:20 -0000</pubDate>
+    <description>A simple survival simulation mod</description>
+  </item>
+  <item>
+    <title>MathmonnierEvent Adventure</title>
+    <link>https://mods.vintagestory.at/show/mod/13935</link>
+    <guid isPermaLink="false">https://mods.vintagestory.at/show/mod/13935#13935</guid>
+    <pubDate>Sun, 27 Dec 2026 22:46:16 -0000</pubDate>
+    <description>In-game NPC and quest editor: routes, reactions, staging, escorts, key and signal doors.</description>
   </item>
 </channel>
 </rss>
